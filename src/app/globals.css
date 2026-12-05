@@ -1,65 +1,336 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SF Mono", Menlo, monospace;
+}
 
+/* ---------------------------------------------------------------------------
+   Tokens. Light first; dark follows the OS.
+   --------------------------------------------------------------------------- */
 :root {
-  --bg: #fbfbfa;
-  --fg: #18181b;
-  --card: #ffffff;
-  --chip: #f4f4f5;
-  --line: #e4e4e7;
-  --track: #ececee;
-  --muted: #71717a;
-  --muted-strong: #3f3f46;
-  --ink: #27272a;
-  --accent: #4338ca;
+  --bg: #f6f6f8;
+  --fg: #0b1020;
+  --card: rgba(255, 255, 255, 0.72);
+  --chip: rgba(15, 23, 42, 0.05);
+  --line: rgba(15, 23, 42, 0.09);
+  --track: rgba(15, 23, 42, 0.07);
+  --muted: #667085;
+  --muted-strong: #344054;
+  --ink: #0b1020;
+  --accent: #e11d63;
+
+  --rose: #ff385c;
+  --magenta: #d6246e;
+  --violet: #7c3aed;
+  --sky: #0ea5e9;
+  --grad: linear-gradient(135deg, #ff385c 0%, #e0247a 45%, #7c3aed 100%);
+  --grad-soft: linear-gradient(135deg, rgba(255, 56, 92, 0.14), rgba(124, 58, 237, 0.14));
+
+  --glass: rgba(255, 255, 255, 0.58);
+  --glass-strong: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.75);
+  --glass-edge: rgba(15, 23, 42, 0.07);
+  --glass-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 0 0 1px var(--glass-edge), 0 12px 40px -12px rgba(15, 23, 42, 0.18);
+  --glass-shadow-lg: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 0 0 1px var(--glass-edge), 0 30px 80px -24px rgba(15, 23, 42, 0.28);
+
+  --aurora-a: rgba(255, 56, 92, 0.32);
+  --aurora-b: rgba(124, 58, 237, 0.26);
+  --aurora-c: rgba(14, 165, 233, 0.22);
+  --aurora-d: rgba(251, 191, 36, 0.18);
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0c0c0e;
-    --fg: #ececef;
-    --card: #141417;
-    --chip: #1f1f23;
-    --line: #2a2a30;
-    --track: #232328;
-    --muted: #9b9ba3;
-    --muted-strong: #c9c9cf;
-    --ink: #e4e4e7;
-    --accent: #a5b4fc;
+    --bg: #06060a;
+    --fg: #f3f4f8;
+    --card: rgba(255, 255, 255, 0.05);
+    --chip: rgba(255, 255, 255, 0.07);
+    --line: rgba(255, 255, 255, 0.1);
+    --track: rgba(255, 255, 255, 0.09);
+    --muted: #9aa0b2;
+    --muted-strong: #cfd3df;
+    --ink: #f3f4f8;
+    --accent: #ff6b8b;
+
+    --glass: rgba(22, 22, 32, 0.55);
+    --glass-strong: rgba(18, 18, 26, 0.78);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-edge: rgba(255, 255, 255, 0.08);
+    --glass-shadow: 0 1px 0 rgba(255, 255, 255, 0.08) inset, 0 0 0 1px var(--glass-edge), 0 16px 48px -16px rgba(0, 0, 0, 0.7);
+    --glass-shadow-lg: 0 1px 0 rgba(255, 255, 255, 0.1) inset, 0 0 0 1px var(--glass-edge), 0 30px 90px -20px rgba(0, 0, 0, 0.85);
+
+    --aurora-a: rgba(255, 56, 92, 0.22);
+    --aurora-b: rgba(124, 58, 237, 0.26);
+    --aurora-c: rgba(14, 165, 233, 0.14);
+    --aurora-d: rgba(251, 146, 60, 0.1);
     color-scheme: dark;
   }
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--bg);
   color: var(--fg);
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "ss01", "cv11";
 }
 
-a {
-  color: var(--accent);
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent);
-  text-underline-offset: 2px;
-}
-a:hover {
-  text-decoration-color: var(--accent);
+::selection {
+  background: rgba(255, 56, 92, 0.22);
 }
 
+/* In a layer, so Tailwind utilities on a link (colour, no-underline) win over these defaults. */
+@layer base {
+  a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent);
+    text-underline-offset: 3px;
+  }
+  a:hover {
+    text-decoration-color: var(--accent);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Backdrop: slow-moving colour fields behind the glass.
+   --------------------------------------------------------------------------- */
+.aurora {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.aurora::before,
+.aurora::after,
+.aurora > span {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  will-change: transform;
+}
+.aurora::before {
+  width: 55vw;
+  height: 55vw;
+  left: -12vw;
+  top: -18vw;
+  background: radial-gradient(circle, var(--aurora-a), transparent 65%);
+  animation: drift-a 26s ease-in-out infinite alternate;
+}
+.aurora::after {
+  width: 50vw;
+  height: 50vw;
+  right: -14vw;
+  top: -10vw;
+  background: radial-gradient(circle, var(--aurora-b), transparent 65%);
+  animation: drift-b 30s ease-in-out infinite alternate;
+}
+.aurora > span:nth-child(1) {
+  width: 45vw;
+  height: 45vw;
+  left: 25vw;
+  top: 40vh;
+  background: radial-gradient(circle, var(--aurora-c), transparent 65%);
+  animation: drift-c 34s ease-in-out infinite alternate;
+}
+.aurora > span:nth-child(2) {
+  width: 35vw;
+  height: 35vw;
+  right: 5vw;
+  top: 70vh;
+  background: radial-gradient(circle, var(--aurora-d), transparent 65%);
+  animation: drift-a 38s ease-in-out infinite alternate-reverse;
+}
+/* fine grain so the gradients don't band */
+.aurora > span:nth-child(3) {
+  inset: 0;
+  border-radius: 0;
+  filter: none;
+  opacity: 0.35;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+@keyframes drift-a {
+  to {
+    transform: translate(8vw, 6vh) scale(1.12);
+  }
+}
+@keyframes drift-b {
+  to {
+    transform: translate(-10vw, 10vh) scale(0.92);
+  }
+}
+@keyframes drift-c {
+  to {
+    transform: translate(-6vw, -8vh) scale(1.15);
+  }
+}
+
+/* Component classes live in a layer so Tailwind utilities (sticky, absolute, …) still win. */
+@layer components {
+/* ---------------------------------------------------------------------------
+   Glass surfaces
+   --------------------------------------------------------------------------- */
+.glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(22px) saturate(1.8);
+  backdrop-filter: blur(22px) saturate(1.8);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+.glass-strong {
+  background: var(--glass-strong);
+  -webkit-backdrop-filter: blur(28px) saturate(2);
+  backdrop-filter: blur(28px) saturate(2);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow-lg);
+}
+/* a soft specular highlight across the top of a glass panel. A background layer, not a
+   pseudo-element, so it needs no position and never fights utilities like sticky. */
+.sheen {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0) 38%);
+}
+@media (prefers-color-scheme: dark) {
+  .sheen {
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0) 40%);
+  }
+}
+
+.lift {
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease;
+}
+.lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--glass-shadow-lg);
+}
+
+.text-gradient {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-grad {
+  background: var(--grad);
+  color: white;
+  box-shadow: 0 10px 30px -10px rgba(225, 29, 99, 0.7), 0 1px 0 rgba(255, 255, 255, 0.35) inset;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.btn-grad:hover {
+  transform: translateY(-1px);
+  filter: saturate(1.15) brightness(1.05);
+  box-shadow: 0 16px 40px -12px rgba(225, 29, 99, 0.8), 0 1px 0 rgba(255, 255, 255, 0.35) inset;
+}
+.btn-grad:disabled {
+  opacity: 0.45;
+  transform: none;
+  filter: grayscale(0.4);
+}
+
+}
+
+/* ---------------------------------------------------------------------------
+   Time bars
+   --------------------------------------------------------------------------- */
+.bar-work {
+  background: var(--grad);
+}
 .stripes {
-  background-image: repeating-linear-gradient(-45deg, var(--muted) 0 3px, transparent 3px 7px);
-  opacity: 0.55;
+  background-image: repeating-linear-gradient(-45deg, rgba(124, 58, 237, 0.55) 0 4px, rgba(124, 58, 237, 0.12) 4px 9px);
+  background-size: 200% 100%;
+  animation: stripes-move 6s linear infinite;
 }
 .stripes-soft {
-  background-image: repeating-linear-gradient(-45deg, var(--chip) 0 4px, var(--card) 4px 8px);
+  background-image: repeating-linear-gradient(-45deg, rgba(124, 58, 237, 0.14) 0 4px, transparent 4px 8px);
+}
+@keyframes stripes-move {
+  to {
+    background-position: 100% 0;
+  }
 }
 
+/* ---------------------------------------------------------------------------
+   Motion
+   --------------------------------------------------------------------------- */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  /* backwards, not both: once finished, hover transforms (.lift) must still apply */
+  animation: rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--tilt, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--tilt, 0deg));
+  }
+}
+.float {
+  animation: float 7s ease-in-out infinite;
+}
 @keyframes pulse-dot {
-  0%, 100% { opacity: 0.35; }
-  50% { opacity: 1; }
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
 }
 .pulse-dot {
   animation: pulse-dot 1.2s ease-in-out infinite;
+}
+@keyframes ping-soft {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.ping-soft {
+  animation: ping-soft 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora::before,
+  .aurora::after,
+  .aurora > span,
+  .float,
+  .rise,
+  .stripes,
+  .ping-soft {
+    animation: none !important;
+  }
+  .lift:hover {
+    transform: none;
+  }
+}
+
+/* thin, quiet scrollbars inside panels */
+.scroll-quiet {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
 }

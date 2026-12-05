@@ -22,22 +22,22 @@ export const OWNER: Record<Owner, { label: string; short: string; cls: string }>
   agent: {
     label: "Agent can do",
     short: "Agent",
-    cls: "bg-emerald-50 text-emerald-800 ring-emerald-600/20 dark:bg-emerald-950 dark:text-emerald-300 dark:ring-emerald-400/30",
+    cls: "bg-emerald-500/12 text-emerald-700 ring-emerald-500/25 dark:text-emerald-300",
   },
   agent_drafts: {
     label: "Agent drafts, you submit",
     short: "Agent drafts",
-    cls: "bg-sky-50 text-sky-800 ring-sky-600/20 dark:bg-sky-950 dark:text-sky-300 dark:ring-sky-400/30",
+    cls: "bg-sky-500/12 text-sky-700 ring-sky-500/25 dark:text-sky-300",
   },
   you: {
     label: "You",
     short: "You",
-    cls: "bg-amber-50 text-amber-900 ring-amber-600/25 dark:bg-amber-950 dark:text-amber-300 dark:ring-amber-400/30",
+    cls: "bg-amber-500/14 text-amber-800 ring-amber-500/30 dark:text-amber-300",
   },
   provider: {
     label: "Waiting on provider",
     short: "Provider",
-    cls: "bg-zinc-100 text-zinc-700 ring-zinc-500/20 dark:bg-zinc-800 dark:text-zinc-300 dark:ring-zinc-400/30",
+    cls: "bg-violet-500/12 text-violet-700 ring-violet-500/25 dark:text-violet-300",
   },
 };
 
@@ -49,17 +49,17 @@ export const EVIDENCE: Record<EvidenceStatus, { label: string; cls: string; help
   },
   verified: {
     label: "Verified",
-    cls: "bg-emerald-50 text-emerald-800 ring-emerald-600/30 dark:bg-emerald-950 dark:text-emerald-300 dark:ring-emerald-400/30",
+    cls: "bg-emerald-500/12 text-emerald-700 ring-emerald-500/30 dark:text-emerald-300",
     help: "A separate check re-read the cited official page and it supports the claim.",
   },
   documented: {
     label: "Documented",
-    cls: "bg-sky-50 text-sky-800 ring-sky-600/20 dark:bg-sky-950 dark:text-sky-300 dark:ring-sky-400/30",
+    cls: "bg-sky-500/12 text-sky-700 ring-sky-500/25 dark:text-sky-300",
     help: "Stated in an official source; not independently re-checked.",
   },
   uncertain: {
     label: "Uncertain",
-    cls: "bg-amber-50 text-amber-900 ring-amber-600/25 dark:bg-amber-950 dark:text-amber-300 dark:ring-amber-400/30",
+    cls: "bg-amber-500/14 text-amber-800 ring-amber-500/30 dark:text-amber-300",
     help: "Community reports or inference, or sources disagree.",
   },
 };

@@ -2,6 +2,7 @@
 
 import { useEffect, useReducer, useRef, useState } from "react";
 import { partialParse } from "@anthropic-ai/sdk/_vendor/partial-json-parser/parser";
+import { PlayCircle, SkipForward } from "lucide-react";
 import RunView from "./run/RunView";
 import { initialRun, runReducer } from "./run/runState";
 import type { Guide } from "@/lib/guide-schema";
@@ -55,20 +56,28 @@ export default function ReplayPlayer({ recording, guide }: { recording: RunRecor
   }, [recording, guide]);
 
   const bar = (
-    <div className="flex flex-wrap items-center gap-2 text-xs">
-      <span className="text-[var(--muted)]">Replay of a real run from {new Date(recording.startedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</span>
-      {SPEEDS.map((s) => (
-        <button
-          key={s}
-          onClick={() => setSpeed(s)}
-          className={`rounded-md px-2 py-1 ring-1 ring-inset ring-[var(--line)] ${s === speed ? "bg-[var(--ink)] text-[var(--bg)]" : ""}`}
-        >
-          {s}×
+    <div className="flex flex-col items-start gap-2 sm:items-end">
+      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)]">
+        <PlayCircle className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden />
+        Replay of a real run, {new Date(recording.startedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}
+      </span>
+      <div className="flex items-center gap-2">
+        <div className="flex rounded-full bg-[var(--chip)] p-1" role="group" aria-label="Playback speed">
+          {SPEEDS.map((s) => (
+            <button
+              key={s}
+              onClick={() => setSpeed(s)}
+              aria-pressed={s === speed}
+              className={`h-8 rounded-full px-3 text-xs font-bold tabular-nums transition ${s === speed ? "glass-strong text-[var(--fg)]" : "text-[var(--muted)] hover:text-[var(--fg)]"}`}
+            >
+              {s}×
+            </button>
+          ))}
+        </div>
+        <button onClick={() => (skip.current = true)} className="btn-grad inline-flex h-10 items-center gap-1.5 rounded-full px-4 text-xs font-bold">
+          <SkipForward className="h-3.5 w-3.5" aria-hidden /> Skip to the guide
         </button>
-      ))}
-      <button onClick={() => (skip.current = true)} className="rounded-md px-2 py-1 font-medium underline underline-offset-2">
-        Skip to the guide
-      </button>
+      </div>
     </div>
   );
 

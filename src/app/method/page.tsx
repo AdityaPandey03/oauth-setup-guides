@@ -6,7 +6,7 @@ import { EVIDENCE, OWNER } from "@/lib/format";
 export const metadata: Metadata = { title: "Method · OAuth Setup Guides" };
 
 function H({ children }: { children: React.ReactNode }) {
-  return <h2 className="mb-2 mt-10 text-xl font-semibold tracking-tight">{children}</h2>;
+  return <h2 className="mb-3 mt-12 text-xl font-extrabold tracking-tight sm:text-2xl">{children}</h2>;
 }
 
 export default function Method() {
@@ -14,8 +14,9 @@ export default function Method() {
   const by = (s: string) => claims.filter((c) => c.status === s).length;
   const tests = library.flatMap((g) => g.tests.map((t) => ({ ...t, app: g.name })));
   return (
-    <div className="max-w-3xl text-[15px] leading-relaxed">
-      <h1 className="text-3xl font-semibold tracking-tight">How these guides are made</h1>
+    <div className="glass-strong sheen mx-auto max-w-3xl rounded-[32px] p-6 text-[15px] leading-relaxed sm:p-10">
+      <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--accent)]">Method</p>
+      <h1 className="mt-1 text-3xl font-extrabold tracking-[-0.03em] sm:text-5xl">How these guides are made</h1>
       <p className="mt-3 text-[var(--muted-strong)]">
         The developer&apos;s real question is not &ldquo;how does OAuth work&rdquo;. It is &ldquo;can I build today, when can I
         launch, and what could stop me&rdquo;. Every guide is organised around that.
@@ -34,7 +35,7 @@ export default function Method() {
       <ul className="space-y-2">
         {(Object.keys(OWNER) as (keyof typeof OWNER)[]).map((k) => (
           <li key={k} className="flex gap-3">
-            <span className={`h-fit whitespace-nowrap rounded-md px-1.5 py-0.5 text-xs font-medium ring-1 ring-inset ${OWNER[k].cls}`}>{OWNER[k].label}</span>
+            <span className={`h-fit whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-bold ring-1 ring-inset ${OWNER[k].cls}`}>{OWNER[k].label}</span>
             <span>
               {k === "agent" && "An agent with access to your own signed-in developer account could do it end to end: console forms, app manifests, redirect URIs, a test OAuth run."}
               {k === "agent_drafts" && "The agent can prepare it, but a person must review and submit: privacy policy, scope justifications, the review submission, a demo-video script."}
@@ -53,7 +54,7 @@ export default function Method() {
       <ul className="space-y-2">
         {(Object.keys(EVIDENCE) as (keyof typeof EVIDENCE)[]).map((k) => (
           <li key={k} className="flex gap-3">
-            <span className={`h-fit whitespace-nowrap rounded-md px-1.5 py-0.5 text-xs font-medium ring-1 ring-inset ${EVIDENCE[k].cls}`}>{EVIDENCE[k].label}</span>
+            <span className={`h-fit whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-bold ring-1 ring-inset ${EVIDENCE[k].cls}`}>{EVIDENCE[k].label}</span>
             <span>{EVIDENCE[k].help}</span>
           </li>
         ))}

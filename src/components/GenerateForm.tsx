@@ -3,8 +3,11 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import Link from "next/link";
+import { ArrowRight, Search, Sparkles } from "lucide-react";
 
 type Match = { slug: string; name: string } | null;
+
+const TRY = ["Notion", "Zoom", "Pipedrive", "QuickBooks", "Figma"];
 
 export default function GenerateForm({ libraryIndex }: { libraryIndex: { slug: string; name: string; aliases: string[] }[] }) {
   const router = useRouter();
@@ -32,44 +35,63 @@ export default function GenerateForm({ libraryIndex }: { libraryIndex: { slug: s
         }
         go(query);
       }}
-      className="space-y-3"
+      className="space-y-4"
     >
-      <div className="flex flex-col gap-2 sm:flex-row">
-        <label htmlFor="app" className="sr-only">
-          App name or website
-        </label>
-        <input
-          id="app"
-          value={q}
-          onChange={(e) => {
-            setQ(e.target.value);
-            setMatch(null);
-          }}
-          maxLength={120}
-          placeholder="Any app name or website, e.g. Calendly or pipedrive.com"
-          className="h-12 flex-1 rounded-xl border border-[var(--line)] bg-[var(--card)] px-4 text-base outline-none ring-[var(--accent)] focus:ring-2"
-        />
-        <button type="submit" className="h-12 rounded-xl bg-[var(--ink)] px-5 font-medium text-[var(--bg)] hover:opacity-90">
-          Research it live
+      {/* Airbnb-style search pill */}
+      <div className="glass-strong sheen group flex items-center gap-2 rounded-full p-2 pl-5 transition focus-within:shadow-[0_0_0_4px_rgba(255,56,92,.15),var(--glass-shadow-lg)] sm:pl-7">
+        <Search className="h-5 w-5 shrink-0 text-[var(--muted)]" aria-hidden />
+        <div className="min-w-0 flex-1">
+          <label htmlFor="app" className="block text-[11px] font-bold uppercase tracking-wider text-[var(--fg)]">
+            <span className="sm:hidden">Which app?</span>
+            <span className="hidden sm:inline">Which app does your agent need?</span>
+          </label>
+          <input
+            id="app"
+            value={q}
+            onChange={(e) => {
+              setQ(e.target.value);
+              setMatch(null);
+            }}
+            maxLength={120}
+            autoComplete="off"
+            placeholder="e.g. Calendly or pipedrive.com"
+            className="w-full bg-transparent text-[15px] text-[var(--fg)] outline-none placeholder:text-[var(--muted)]"
+          />
+        </div>
+        <button type="submit" className="btn-grad flex h-12 shrink-0 items-center gap-2 rounded-full px-4 font-semibold sm:h-14 sm:px-6">
+          <Sparkles className="h-4 w-4" aria-hidden />
+          <span className="hidden sm:inline">Research live</span>
+          <span className="sm:hidden">Go</span>
         </button>
       </div>
+
       {match && (
-        <div className="flex flex-wrap items-center gap-3 rounded-xl bg-[var(--card)] p-3 text-sm ring-1 ring-[var(--line)]">
+        <div className="glass rise flex flex-wrap items-center gap-3 rounded-2xl px-4 py-3 text-sm">
           <span>
             <strong>{match.name}</strong> already has a checked guide.
           </span>
-          <Link href={`/guides/${match.slug}`} className="font-medium">
-            Open it
+          <Link href={`/guides/${match.slug}`} className="inline-flex items-center gap-1 font-semibold">
+            Open it <ArrowRight className="h-3.5 w-3.5" />
           </Link>
           <button type="button" onClick={() => go(q)} className="text-[var(--muted-strong)] underline underline-offset-2">
             Research it live anyway
           </button>
         </div>
       )}
-      <p className="text-sm text-[var(--muted)]">
-        An agent reads the provider&apos;s docs and writes a guide in about 2–4 minutes. Every claim links to the page it came
-        from, and claims it could not back up are marked uncertain.
-      </p>
+
+      <div className="flex flex-wrap items-center gap-2 pl-2 text-sm">
+        <span className="text-[var(--muted)]">Try</span>
+        {TRY.map((t) => (
+          <button
+            key={t}
+            type="button"
+            onClick={() => go(t)}
+            className="glass rounded-full px-3 py-1 text-[13px] font-medium text-[var(--muted-strong)] transition hover:text-[var(--fg)] hover:shadow-[var(--glass-shadow-lg)]"
+          >
+            {t}
+          </button>
+        ))}
+      </div>
     </form>
   );
 }

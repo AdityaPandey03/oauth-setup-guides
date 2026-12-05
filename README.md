@@ -4,7 +4,7 @@ Tells a developer what it takes to get an OAuth app approved with a provider bef
 
 Built for Composio's APM (Integrations) take-home.
 
-- **Live demo:** _link to add after deploy_
+- **Live demo:** https://oauth-setup-guides-bay.vercel.app
 - **Library:** five checked guides (Gmail, Slack, HubSpot, Shopify, X), chosen to span the range from "self-serve in minutes" to "weeks of security review" and "paid API tier".
 - **Live generation:** type any app name or URL. An agent researches it while you watch the searches, the pages it opens and the guide filling in. The result gets a share link, and the link can replay the run.
 - **Directory:** all 687 OAuth toolkits in Composio's catalog, marked by whether Composio already supplies the OAuth app (139) or the developer must bring their own (548).
