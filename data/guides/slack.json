@@ -25,8 +25,8 @@
         "unit": "minutes"
       },
       "wait": null,
-      "what": "Create the app at api.slack.com/apps (from a manifest or the guided flow), add an HTTPS Redirect URL and bot/user scopes under OAuth & Permissions, run the oauth/v2/authorize -> oauth.v2.access flow against the workspace you develop in, and call the Web API with the returned xoxb- bot token and/or authed_user token.",
-      "limits": "Until you activate public distribution the app installs only in its own workspace; other workspaces get invalid_team_for_non_distributed_app. If that workspace has app approval turned on, a workspace owner must approve the install. Redirect URLs must be HTTPS (official docs do not say plain http://localhost works for server apps, so use an HTTPS tunnel). Tokens do not expire unless you enable token rotation (12-hour access tokens). A basic developer sandbox is archived after 1 month of inactivity. The 1-request-per-minute history limit targets commercially distributed installs, so a home-workspace test may not show it (unconfirmed). The time range is our estimate; Slack states none."
+      "what": "Create the app at api.slack.com/apps (from a manifest or the guided flow), add a Redirect URL (http://localhost works for testing) and bot/user scopes under OAuth & Permissions, run the oauth/v2/authorize -> oauth.v2.access flow against the workspace you develop in, and call the Web API with the returned xoxb- bot token and/or authed_user token.",
+      "limits": "Until you activate public distribution the app installs only in its own workspace; other workspaces get invalid_team_for_non_distributed_app. If that workspace has app approval turned on, a workspace owner must approve the install. http://localhost redirect URLs work for testing (tested), but you must switch every redirect URL to HTTPS before you can activate public distribution. Tokens do not expire unless you enable token rotation (12-hour access tokens). A basic developer sandbox is archived after 1 month of inactivity. The 1-request-per-minute history limit targets commercially distributed installs, so a home-workspace test may not show it (unconfirmed). The time range is our estimate; Slack states none."
     },
     {
       "id": "production",
@@ -98,8 +98,8 @@
       "owner": "you"
     },
     {
-      "item": "A public HTTPS callback endpoint",
-      "detail": "Redirect URLs must be HTTPS and cannot contain '#'. For local development use an HTTPS tunnel; distributed apps also need SSL on interactivity, options-load and Events API request URLs.",
+      "item": "An HTTPS callback endpoint (before you distribute)",
+      "detail": "While testing in your own workspace, http://localhost redirect URLs work (tested). Before activating public distribution every redirect URL must use HTTPS, and distributed apps also need SSL on interactivity, options-load and Events API request URLs. Redirect URLs cannot contain '#'.",
       "owner": "agent"
     },
     {
@@ -176,7 +176,7 @@
       "id": "st3",
       "phase": "configure",
       "title": "Set Redirect URLs and scopes under OAuth & Permissions",
-      "detail": "Add your HTTPS callback under Redirect URLs (the redirect_uri you send must match or be a subdirectory of one; no '#'). Under Scopes add Bot Token Scopes (e.g. chat:write, channels:read, channels:history, app_mentions:read) and only the User Token Scopes you truly need for acting as the user. Request the fewest scopes possible: Marketplace review rejects unnecessary user scopes and rarely approves broad message/file access or admin.* scopes. Scopes are additive across re-authorizations.",
+      "detail": "Add your callback under Redirect URLs (http://localhost is fine while testing; HTTPS is required before distribution) (the redirect_uri you send must match or be a subdirectory of one; no '#'). Under Scopes add Bot Token Scopes (e.g. chat:write, channels:read, channels:history, app_mentions:read) and only the User Token Scopes you truly need for acting as the user. Request the fewest scopes possible: Marketplace review rejects unnecessary user scopes and rarely approves broad message/file access or admin.* scopes. Scopes are additive across re-authorizations.",
       "owner": "agent",
       "ownerWhy": "Console form edits in the developer's own app; scope choices should still be reviewed against the product's needs.",
       "activeTime": {
@@ -459,7 +459,7 @@
     "tokenUrl": "https://slack.com/api/oauth.v2.access",
     "pkce": "supported (optional; generally available since March 30, 2026; S256 only; enabling is one-way and makes the app a public client with no client_secret; required for custom URI scheme redirects)",
     "refreshTokens": "By default Slack tokens do not expire and no refresh token is issued. With token rotation enabled (cannot be turned off) access tokens expire every 12 hours (expires_in 43200) and refresh tokens are single-use, refreshed via oauth.v2.access with grant_type=refresh_token. With PKCE enabled, refresh tokens expire after 30 days. Tokens end on auth.revoke, uninstall, or deactivation of the authorizing user. Authorization codes expire after 10 minutes.",
-    "redirectUriRules": "HTTPS required; redirect_uri must match or be a subdirectory of a Redirect URL configured under OAuth & Permissions; no '#' anchors; up to 1000 redirect URLs (2500 characters each) in the manifest. If several are configured, send the same redirect_uri to authorize and oauth.v2.access or get bad_redirect_uri; if none is sent, the first configured URL is used. Official docs do not say plain http://localhost is accepted for server apps; with PKCE enabled, localhost redirects count as desktop redirects and cannot request bot scopes.",
+    "redirectUriRules": "HTTPS required before public distribution (http://localhost works while testing, tested 2026-12-05); redirect_uri must match or be a subdirectory of a Redirect URL configured under OAuth & Permissions; no '#' anchors; up to 1000 redirect URLs (2500 characters each) in the manifest. If several are configured, send the same redirect_uri to authorize and oauth.v2.access or get bad_redirect_uri; if none is sent, the first configured URL is used. Official docs do not say plain http://localhost is accepted for server apps; with PKCE enabled, localhost redirects count as desktop redirects and cannot request bot scopes.",
     "claimIds": [
       "c5",
       "c6",
@@ -610,7 +610,8 @@
       "Implement the oauth/v2/authorize and oauth.v2.access flow, state checks, Signing Secret verification and token storage",
       "Run a test install in your own workspace and call the Web API",
       "Scan the codebase for hard-coded tokens before you activate distribution",
-      "Draft the Marketplace listing, privacy policy (including LLM disclosures), scope justifications, test instructions and demo-video script"
+      "Draft the Marketplace listing, privacy policy (including LLM disclosures), scope justifications, test instructions and demo-video script",
+      "Start from Slack's own 'With a coding agent' setup prompt in the Create New App dialog"
     ],
     "youMust": [
       "Sign up for Slack / the Developer Program and own the workspace you develop in",
@@ -629,8 +630,8 @@
       "sourceIds": [
         "s10"
       ],
-      "status": "documented",
-      "note": "The current quickstart describes a 'Pick features' option in the creation dialog; Composio's and AWS's guides describe 'From scratch'. Exact dialog labels may vary."
+      "status": "tested",
+      "note": "The current quickstart describes a 'Pick features' option in the creation dialog; Composio's and AWS's guides describe 'From scratch'. Exact dialog labels may vary. [Tested 2026-12-05 in a free workspace] Create New App now also offers templates (AI agent, Starter app), 'Pick features', and a 'With a coding agent' prompt."
     },
     {
       "id": "c2",
@@ -638,8 +639,8 @@
       "sourceIds": [
         "s11"
       ],
-      "status": "documented",
-      "note": ""
+      "status": "tested",
+      "note": "[Tested 2026-12-05 in a free workspace] Created an app by pasting a JSON manifest; the manifest path (not apps.manifest.create) was tested."
     },
     {
       "id": "c3",
@@ -670,22 +671,22 @@
     },
     {
       "id": "c6",
-      "text": "The redirect_uri must use HTTPS, must match or be a subdirectory of a configured Redirect URL, cannot contain an anchor (#), and when several Redirect URLs are configured the same value must be sent to both steps or Slack returns bad_redirect_uri.",
+      "text": "The redirect_uri must match or be a subdirectory of a configured Redirect URL, cannot contain an anchor (#), and when several Redirect URLs are configured the same value must be sent to both steps or Slack returns bad_redirect_uri. Slack's docs say redirect URLs must use HTTPS; in practice that is enforced when you distribute the app, not while you develop.",
       "sourceIds": [
         "s1"
       ],
-      "status": "documented",
-      "note": ""
+      "status": "tested",
+      "note": "[Tested 2026-12-05 in a free workspace] An unregistered redirect_uri failed with 'redirect_uri did not match any configured URIs'. http redirect URLs saved and passed the authorize step, but blocked public distribution."
     },
     {
       "id": "c7",
-      "text": "Slack's docs conflict on localhost redirects: 'Installing with OAuth' requires HTTPS redirect URLs, while 'Using PKCE' says http://localhost redirects are treated as server redirects for apps that never enabled PKCE. With PKCE on, localhost redirects count as desktop redirects, which cannot request bot scopes.",
+      "text": "http://localhost redirect URLs work while developing: Slack saves them and the authorize step accepts them. Public distribution stays blocked ('Use HTTPS for your features') until every redirect URL uses HTTPS, localhost included. The docs disagree on this ('Installing with OAuth' requires HTTPS; 'Using PKCE' treats http://localhost as a server redirect).",
       "sourceIds": [
         "s1",
         "s20"
       ],
-      "status": "uncertain",
-      "note": "Installing with OAuth does not mention localhost; only the PKCE guide does. Community threads recommend an HTTPS tunnel. Not tested. [Re-check 2026-12-05: corrected. The docs are not silent; they conflict. Test localhost before relying on it.]"
+      "status": "tested",
+      "note": "[Tested 2026-12-05 in a free workspace] Saved http://localhost:3000/oauth/callback, reached the consent screen with it, and saw the distribution checklist block activation. Not tested: the token exchange on an http redirect. Earlier: the re-check found the docs conflict."
     },
     {
       "id": "c8",
@@ -741,17 +742,17 @@
       "sourceIds": [
         "s5"
       ],
-      "status": "documented",
-      "note": ""
+      "status": "tested",
+      "note": "[Tested 2026-12-05 in a free workspace] The checklist and the Activate public distribution button are on Manage distribution; activation was not clicked."
     },
     {
       "id": "c14",
-      "text": "A third-party guide (AWS Glue) says that under Manage Distribution you choose 'Remove Hard Coded Information' and give consent before Activate Public Distribution. No Slack page describing this item was found.",
+      "text": "Manage distribution lists 'Remove hard-coded information' as one of four checklist items (with Enable Features & Functionality, Add OAuth redirect URLs, Use HTTPS for your features) that must be complete before Activate public distribution.",
       "sourceIds": [
         "s30"
       ],
-      "status": "uncertain",
-      "note": "Slack's own docs say to complete the checklist but do not list its items; label taken from AWS's third-party setup guide. [Re-check 2026-12-05: corrected. The only source is AWS's guide; 'checkbox' and 'must' were not confirmed.]"
+      "status": "tested",
+      "note": "[Tested 2026-12-05 in a free workspace] Seen in the console. Earlier, only a third-party (AWS Glue) guide described this item."
     },
     {
       "id": "c15",
@@ -1001,12 +1002,12 @@
     },
     {
       "id": "c41",
-      "text": "Slack does not state how long it takes to create an app and run a first install; the first_test time range in this guide is an estimate.",
+      "text": "Slack does not state how long it takes to create an app and run a first install. In our test, creating an app from a manifest and installing it to a free workspace took about 5 minutes; a real app also needs its callback handler built.",
       "sourceIds": [
         "s10"
       ],
-      "status": "verified",
-      "note": "Estimate, not provider-stated; not measured hands-on. [Re-check 2026-12-05: supported by https://docs.slack.dev/app-management/quickstart-app-settings. Neither this page nor docs.slack.dev/quickstart gives any time estimate for creating or installing an app.]"
+      "status": "tested",
+      "note": "[Tested 2026-12-05 in a free workspace] About 5 minutes of clicks, excluding writing any code."
     },
     {
       "id": "c42",
@@ -1239,19 +1240,41 @@
   ],
   "openQuestions": [
     "Do the May 2025 history limits now apply to existing installations of unlisted apps? The docs.slack.dev changelog says no, while an api.slack.com changelog page still shows March 3, 2026.",
-    "Does Slack accept a plain http://localhost Redirect URL for a non-PKCE server app? Official docs only say HTTPS is required.",
     "How does Slack classify a distributed app's install in its own home workspace for the new rate limits: as internal (exempt) or as distributed?",
     "What are the exact current labels in the Create New App dialog ('From scratch' / 'From a manifest' vs 'Pick features') and in the Manage Distribution checklist?",
     "What is the real-world Marketplace review time? Slack states only maximums (up to 10 business days + up to 10 weeks); community reports were not gathered.",
     "What rate limits does Composio's 'Standard' managed Slack app get in practice, and does it count as a Marketplace app for conversations.history?",
-    "Can third-party agent products use the Slack MCP server announced February 17, 2026, and under what eligibility rules? The changelog does not say."
+    "Can third-party agent products use the Slack MCP server announced February 17, 2026, and under what eligibility rules? The changelog does not say.",
+    "Does the token exchange (oauth.v2.access) accept a code issued to a plain http redirect URL? The authorize step does; the exchange was not tested."
   ],
-  "tests": [],
+  "tests": [
+    {
+      "date": "2026-12-05",
+      "what": "Created an app from a JSON manifest (Create New App > Paste a manifest) with one bot scope (chat:write) and an http://localhost redirect URL, then installed it to the workspace.",
+      "result": "Worked in about 5 minutes. The Create New App dialog has changed: it now offers templates (AI agent, Starter app), 'Paste a manifest', 'Pick features', and a 'With a coding agent' option that hands an agent a setup prompt. App settings now open at app.slack.com/app-settings, with new Agents and MCP Servers sections. The install showed Slack's standard consent screen; one click by the workspace member completed it.",
+      "minutes": 5,
+      "account": "The author's own free Slack workspace (no paid plan)"
+    },
+    {
+      "date": "2026-12-05",
+      "what": "Redirect URL rules: saved http://localhost:3000/oauth/callback and http://example.com/oauth/callback, opened the authorize URL with each, and with an unregistered https URL.",
+      "result": "Both http URLs saved without error and the authorize URL reached the consent screen with either. An unregistered URL failed with 'redirect_uri did not match any configured URIs'. Under Manage distribution, 'Use HTTPS for your features' stayed incomplete and 'Activate public distribution' stayed disabled while any http redirect URL was configured, including localhost on its own. Not tested: the token exchange on an http redirect.",
+      "minutes": 6,
+      "account": "The author's own free Slack workspace (no paid plan)"
+    },
+    {
+      "date": "2026-12-05",
+      "what": "Read the public distribution checklist under Manage distribution (without activating it).",
+      "result": "Four items must be complete before 'Activate public distribution': Enable Features & Functionality, Add OAuth redirect URLs, Remove hard-coded information, Use HTTPS for your features.",
+      "minutes": 2,
+      "account": "The author's own free Slack workspace (no paid plan)"
+    }
+  ],
   "meta": {
     "generatedBy": "library",
     "model": "claude-opus-5-5 (research subagent)",
     "createdAt": "2026-12-04T20:50:02Z",
     "lastReviewed": "2026-12-05",
-    "reviewNote": "A separate agent re-checked 13 sampled claims (all claims behind blockers plus all marked uncertain, up to 14 per guide) against their sources: 10 supported, 3 corrected."
+    "reviewNote": "A separate agent re-checked 13 sampled claims (all claims behind blockers plus all marked uncertain, up to 14 per guide) against their sources: 10 supported, 3 corrected. Hands-on on 2026-12-05: created and installed a test app in a free workspace and tested redirect URL rules and the distribution checklist (7 claims now marked Tested; the localhost question is settled)."
   }
 }

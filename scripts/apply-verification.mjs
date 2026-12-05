@@ -21,6 +21,11 @@ for (const slug of slugs) {
   for (const r of v.results) {
     const c = g.claims.find((x) => x.id === r.id);
     if (!c) continue;
+    // A hands-on result outranks a docs re-check: never overwrite a claim marked tested.
+    if (c.status === "tested") {
+      tally[r.verdict === "supported" ? "supported" : "corrected"]++;
+      continue;
+    }
     const fix = corrections[slug]?.[r.id];
     const base = strip(c.note);
     if (fix) {
@@ -39,8 +44,9 @@ for (const slug of slugs) {
     }
   }
   const n = v.results.length;
+  const handsOn = (g.meta.reviewNote ?? "").match(/ Hands-on .*$/)?.[0] ?? "";
   g.meta.lastReviewed = v.checkedAt;
-  g.meta.reviewNote = `A separate agent re-checked ${n} sampled claims (all claims behind blockers plus all marked uncertain, up to 14 per guide) against their sources: ${tally.supported} supported, ${tally.corrected} corrected${tally.partly ? `, ${tally.partly} partly supported` : ""}${tally.not_supported ? `, ${tally.not_supported} not supported` : ""}${tally.unreachable ? `, ${tally.unreachable} unreachable` : ""}.`;
+  g.meta.reviewNote = `A separate agent re-checked ${n} sampled claims (all claims behind blockers plus all marked uncertain, up to 14 per guide) against their sources: ${tally.supported} supported, ${tally.corrected} corrected${tally.partly ? `, ${tally.partly} partly supported` : ""}${tally.not_supported ? `, ${tally.not_supported} not supported` : ""}${tally.unreachable ? `, ${tally.unreachable} unreachable` : ""}.${handsOn}`;
   await writeFile(gpath, JSON.stringify(g, null, 2) + "\n");
   console.log(`${slug}: ${g.meta.reviewNote}`);
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { library } from "@/lib/library";
 import { EVIDENCE, OWNER } from "@/lib/format";
+import corrections from "../../../research/verification/corrections.json";
 
 export const metadata: Metadata = { title: "Method · OAuth Setup Guides" };
 
@@ -20,6 +21,34 @@ export default function Method() {
       <p className="mt-3 text-[var(--muted-strong)]">
         The developer&apos;s real question is not &ldquo;how does OAuth work&rdquo;. It is &ldquo;can I build today, when can I
         launch, and what could stop me&rdquo;. Every guide is organised around that.
+      </p>
+
+      <H>What a provider OAuth app is</H>
+      <p>
+        Three things get confused. The <strong>provider OAuth app</strong> is registered once with Slack, Google and so on: it
+        holds the client ID and secret, the redirect URLs, the scopes it may ask for, and the name and logo users see on the
+        consent screen. Your <strong>integration</strong> (an auth config in Composio) points at one OAuth app. Each{" "}
+        <strong>user connection</strong> is a token issued when one of your users clicks Allow on that consent screen.
+      </p>
+      <div className="my-5 grid gap-2 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:items-stretch">
+        {[
+          ["Provider OAuth app", "One per product. Client ID and secret, redirect URLs, scopes, consent-screen branding. Approval and review apply here."],
+          ["Your integration", "Your agent's config that uses the app. In Composio: an auth config, with Composio's managed app or your own."],
+          ["Users' connections", "One token per user, issued when they click Allow. Limits like 100 test users or 25 connections apply here."],
+        ].map(([t, d], i, all) => (
+          <div key={t} className="contents">
+            <div className="rounded-2xl bg-[var(--chip)] p-4 text-sm">
+              <p className="font-extrabold">{t}</p>
+              <p className="mt-1 text-[var(--muted-strong)]">{d}</p>
+            </div>
+            {i < all.length - 1 && <span className="hidden items-center justify-center text-xl text-[var(--muted)] sm:flex" aria-hidden>→</span>}
+          </div>
+        ))}
+      </div>
+      <p>
+        That is why the first question is whether you need your own app at all. With a Composio-managed app, users see
+        Composio on the consent screen and you can connect them today. With your own app you control the name, scopes and rate
+        limits, but the provider&apos;s review is on you, and that is what these guides cover.
       </p>
 
       <H>Two milestones, not one timeline</H>
@@ -88,6 +117,38 @@ export default function Method() {
           No app was submitted for review.
         </li>
       </ol>
+
+      <H>What the checks changed</H>
+      <p>The re-check found 8 claims only partly supported. Each was rewritten or kept uncertain, not rounded up:</p>
+      <ul className="mt-3 space-y-1.5 text-sm">
+        {Object.entries(corrections as Record<string, Record<string, { why?: string }> | string>)
+          .filter(([app]) => !app.startsWith("_"))
+          .flatMap(([app, items]) =>
+            Object.entries(items as Record<string, { why?: string }>).map(([id, x]) => (
+              <li key={app + id} className="flex gap-2">
+                <span className="shrink-0 rounded-full bg-[var(--chip)] px-2 py-0.5 font-mono text-[11px] font-bold">
+                  {app} {id}
+                </span>
+                <span className="text-[var(--muted-strong)]">{x.why}</span>
+              </li>
+            )),
+          )}
+      </ul>
+      {tests.length > 0 && (
+        <>
+          <p className="mt-5">Hands-on, in a real account:</p>
+          <ul className="mt-3 space-y-2 text-sm">
+            {tests.map((t, i) => (
+              <li key={i} className="rounded-2xl bg-[var(--chip)] p-3">
+                <p className="font-bold">
+                  {t.app}: {t.what}
+                </p>
+                <p className="mt-1 text-[var(--muted-strong)]">{t.result}</p>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
 
       <H>How a live guide is made</H>
       <ol className="list-decimal space-y-2 pl-5">

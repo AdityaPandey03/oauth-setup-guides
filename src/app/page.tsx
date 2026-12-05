@@ -183,7 +183,7 @@ export default function Home() {
       {/* Library */}
       <section>
         <SectionHead id="library" kicker="The library" title="Five checked guides, from easy to gated">
-          Drafted by research agents from official docs, then separate agents re-checked a sample against the cited pages.
+          Drafted by research agents from official docs, then separate agents re-checked a sample against the cited pages. Slack was also set up hands-on in a real workspace.
         </SectionHead>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {library.map((g, i) => {
