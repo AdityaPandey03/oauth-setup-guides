@@ -1,0 +1,104 @@
+{
+  "checkedAt": "2026-12-05",
+  "checker": "claude-opus-5-5 (verifier subagent)",
+  "results": [
+    {
+      "id": "c9",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+      "found": "The scope table marks gmail.labels Non-sensitive, gmail.send Sensitive, and mail.google.com/, gmail.readonly, compose, insert, modify, metadata, settings.basic, settings.sharing Restricted. support.google.com/cloud/answer/13464325 lists the same eight as restricted.",
+      "fix": ""
+    },
+    {
+      "id": "c12",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification",
+      "found": "Apps that can access restricted data from or through a third-party server must pass a security assessment by \"an independent, third-party assessor that is approved by Google\". Google says it uses the App Defense Alliance CASA framework.",
+      "fix": ""
+    },
+    {
+      "id": "c13",
+      "verdict": "supported",
+      "checkedUrl": "https://support.google.com/cloud/answer/13463816",
+      "found": "This page says assessment is every 12 months from the previous Letter of Validation (LOV) effective date, and the reassessment must be a comprehensive test regardless of app changes. The restricted-scope-verification page says reverify at least every 12 months after the assessor's Letter of Assessment (LOA) approval date.",
+      "fix": ""
+    },
+    {
+      "id": "c15",
+      "verdict": "supported",
+      "checkedUrl": "https://support.google.com/cloud/answer/13463817",
+      "found": "FAQ: \"Google does not charge the developer any fees for security assessment.\" It says the developer and the assessor agree the cost, with no involvement from Google.",
+      "fix": ""
+    },
+    {
+      "id": "c11",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/identity/protocols/oauth2/production-readiness/sensitive-scope-verification",
+      "found": "Requirements: a privacy policy hosted on the same domain as the home page; authorized domains verified in Search Console by an account that is Owner or Editor on the project; a justification for each scope explaining why a narrower scope isn't enough; and a demo video uploaded to YouTube with Visibility set to Unlisted. The restricted-scope page repeats these.",
+      "fix": ""
+    },
+    {
+      "id": "c21",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/identity/protocols/oauth2/production-readiness/brand-verification",
+      "found": "Authorized domains must contain the top private domains of the home page, privacy policy and terms of service URIs, plus the redirect URIs or JavaScript origins of \"Web application\" OAuth clients. All must be verified in Google Search Console.",
+      "fix": ""
+    },
+    {
+      "id": "c5",
+      "verdict": "supported",
+      "checkedUrl": "https://support.google.com/cloud/answer/15549945?hl=en",
+      "found": "Testing projects are \"limited to up to 100 test users listed in the OAuth consent screen\", and a test user consumes the project's test-user quota once added. The path Audience > Test users > Add users comes from developers.google.com/workspace/guides/configure-oauth-consent.",
+      "fix": ""
+    },
+    {
+      "id": "c6",
+      "verdict": "supported",
+      "checkedUrl": "https://support.google.com/cloud/answer/15549945?hl=en",
+      "found": "Google shows test users a warning before they authorize. Their authorizations \"will expire seven days from the time of consent\", and so do offline refresh tokens. Requests limited to userinfo.email, userinfo.profile and openid are exempt. developers.google.com/identity/protocols/oauth2 ties the 7-day expiry to External user type with Testing status.",
+      "fix": ""
+    },
+    {
+      "id": "c8",
+      "verdict": "supported",
+      "checkedUrl": "https://support.google.com/cloud/answer/15549945?hl=en",
+      "found": "Unverified apps are capped at 100 new users in total after the unverified-app screen. The cap \"applies over the entire lifetime of the project, and it cannot be reset or changed\", and the FAQ (13463817) says the same. However, the cited 7454865 says quotas \"might be adjusted for specific apps\" based on history and risk.",
+      "fix": "Optional nuance: Google's Unverified apps page (support.google.com/cloud/answer/7454865) says user quotas may be adjusted per app based on app history, developer reputation and riskiness."
+    },
+    {
+      "id": "c37",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/workspace/workspace-api-user-data-developer-policy",
+      "found": "The policy lists four permitted types: built-in and web email clients; apps that automatically back up email; apps that enhance the email experience for productivity; and apps that use email information for reporting or monitoring that benefits users.",
+      "fix": ""
+    },
+    {
+      "id": "c38",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/workspace/workspace-api-user-data-developer-policy",
+      "found": "The policy prohibits transferring, selling or using user data to create, train or improve an ML/AI model \"beyond that specific user's personalized model\".",
+      "fix": ""
+    },
+    {
+      "id": "c39",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/terms/api-services-user-data-policy",
+      "found": "Limited Use: use data only for prominent user-facing features; \"Transfers of data are not allowed, except\" in listed cases; no human reading without affirmative agreement, with listed exceptions; no use for serving ads, including retargeting or personalized/interest-based ads.",
+      "fix": ""
+    },
+    {
+      "id": "c33",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.google.com/workspace/gmail/api/reference/quota",
+      "found": "The quota page says \"MCP requirement enforcement starts February 1, 2027.\" External agents must use Workspace MCP servers or gwscli, and internal agentic use may use REST. The release notes (Nov 24, 2026) say external agents calling REST directly are limited to Standard Tier quotas regardless of tier.",
+      "fix": ""
+    },
+    {
+      "id": "c3",
+      "verdict": "supported",
+      "checkedUrl": "https://support.google.com/cloud/answer/15549945?hl=en",
+      "found": "Internal limits authorization to org members, and an org_internal error shows for outsiders. External is available to any Google Account. Personal limits authorization to the creating account; it \"cannot be changed to External or Internal\", and External or Internal apps cannot be switched to Personal. Also confirmed on support.google.com/cloud/answer/15544987.",
+      "fix": ""
+    }
+  ]
+}

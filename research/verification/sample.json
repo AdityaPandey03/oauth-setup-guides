@@ -1,0 +1,961 @@
+{
+ "rule": "Every claim cited by a blocker, plus every claim marked uncertain (capped at 14 per guide).",
+ "sample": {
+  "gmail": [
+   {
+    "id": "c9",
+    "text": "Google classifies gmail.labels as non-sensitive, gmail.send as sensitive, and https://mail.google.com/, gmail.readonly, gmail.compose, gmail.insert, gmail.modify, gmail.metadata, gmail.settings.basic and gmail.settings.sharing as restricted.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Choose Gmail API scopes",
+      "url": "https://developers.google.com/workspace/gmail/api/auth/scopes"
+     },
+     {
+      "title": "Restricted Scopes (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/13464325"
+     }
+    ]
+   },
+   {
+    "id": "c12",
+    "text": "Apps using restricted scopes that access the data from or through a third-party server must pass a security assessment by a Google-approved independent assessor using the App Defense Alliance CASA framework.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Restricted scope verification",
+      "url": "https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification"
+     },
+     {
+      "title": "Security Assessment (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/13465431?hl=en"
+     },
+     {
+      "title": "Choose Gmail API scopes",
+      "url": "https://developers.google.com/workspace/gmail/api/auth/scopes"
+     },
+     {
+      "title": "App Defense Alliance: CASA standard",
+      "url": "https://www.appdefensealliance.org/standards/casa"
+     }
+    ]
+   },
+   {
+    "id": "c13",
+    "text": "Restricted-scope apps must be reverified and reassessed at least every 12 months after the assessor's Letter of Assessment/Validation date, and the annual reassessment is a comprehensive test even if the app has not changed.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Restricted scope verification",
+      "url": "https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification"
+     },
+     {
+      "title": "Annual Recertification (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/13463816"
+     },
+     {
+      "title": "Security Assessment (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/13465431?hl=en"
+     },
+     {
+      "title": "OAuth App Verification Help Center (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/9110914"
+     }
+    ]
+   },
+   {
+    "id": "c15",
+    "text": "Google does not charge the developer for the security assessment; the cost is agreed between the developer and the assessor.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "OAuth App Verification: Frequently Asked Questions",
+      "url": "https://support.google.com/cloud/answer/13463817"
+     }
+    ]
+   },
+   {
+    "id": "c11",
+    "text": "Sensitive and restricted scope verification require a privacy policy on the same domain as the home page, Search Console verification of authorized domains by a project Owner or Editor, a justification per scope explaining why a narrower scope is insufficient, and a demo video uploaded to YouTube as Unlisted.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Sensitive scope verification",
+      "url": "https://developers.google.com/identity/protocols/oauth2/production-readiness/sensitive-scope-verification"
+     },
+     {
+      "title": "Restricted scope verification",
+      "url": "https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification"
+     }
+    ]
+   },
+   {
+    "id": "c21",
+    "text": "For brand verification, Authorized domains must list the top private domains of the home page, privacy policy and terms of service, plus the redirect URIs or JavaScript origins of Web application clients, and each must be verified in Google Search Console.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Brand verification",
+      "url": "https://developers.google.com/identity/protocols/oauth2/production-readiness/brand-verification"
+     }
+    ]
+   },
+   {
+    "id": "c5",
+    "text": "With publishing status Testing, a project is limited to up to 100 test users listed on the OAuth consent screen (Audience > Test users > Add users), and a test user consumes quota once added.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage App Audience (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/15549945?hl=en"
+     },
+     {
+      "title": "Configure the OAuth consent screen and choose scopes (Google Workspace)",
+      "url": "https://developers.google.com/workspace/guides/configure-oauth-consent"
+     },
+     {
+      "title": "OAuth production readiness overview",
+      "url": "https://developers.google.com/identity/protocols/oauth2/production-readiness/overview?hl=en"
+     }
+    ]
+   },
+   {
+    "id": "c6",
+    "text": "Test users see a warning before authorizing, and for External projects in Testing, authorizations and offline refresh tokens expire seven days after consent unless only name, email and profile (OpenID) scopes are requested.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage App Audience (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/15549945?hl=en"
+     },
+     {
+      "title": "Using OAuth 2.0 to Access Google APIs",
+      "url": "https://developers.google.com/identity/protocols/oauth2"
+     }
+    ]
+   },
+   {
+    "id": "c8",
+    "text": "Unverified apps requesting sensitive or restricted scopes show an unverified-app screen and are limited to 100 new users in total over the project's lifetime; Google says the cap cannot be reset or changed.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage App Audience (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/15549945?hl=en"
+     },
+     {
+      "title": "OAuth App Verification: Frequently Asked Questions",
+      "url": "https://support.google.com/cloud/answer/13463817"
+     },
+     {
+      "title": "Unverified apps (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/7454865"
+     }
+    ]
+   },
+   {
+    "id": "c37",
+    "text": "Permitted application types for Gmail restricted scopes are email clients, apps that automatically back up email, apps that enhance the email experience for productivity, and apps that use email information for reporting or monitoring that benefits users.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Google Workspace API user data and developer policy",
+      "url": "https://developers.google.com/workspace/workspace-api-user-data-developer-policy"
+     }
+    ]
+   },
+   {
+    "id": "c38",
+    "text": "The Workspace API user data policy prohibits transferring, selling or using user data to create, train or improve ML or AI models beyond that specific user's personalized model.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Google Workspace API user data and developer policy",
+      "url": "https://developers.google.com/workspace/workspace-api-user-data-developer-policy"
+     }
+    ]
+   },
+   {
+    "id": "c39",
+    "text": "Under Limited Use, Google user data may be used only for prominent user-facing features, may not be transferred except in listed cases, may not be read by humans without affirmative consent (with listed exceptions), and may not be used for ads.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Google API Services User Data Policy",
+      "url": "https://developers.google.com/terms/api-services-user-data-policy"
+     }
+    ]
+   },
+   {
+    "id": "c33",
+    "text": "Google says external AI agents or similar access tools calling Google Workspace data must use Google Workspace MCP servers or gwscli, with enforcement from February 1, 2027; external agents calling REST APIs directly are limited to Standard Tier quotas, and internal agentic use may keep using REST.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Gmail API and MCP server quotas",
+      "url": "https://developers.google.com/workspace/gmail/api/reference/quota"
+     },
+     {
+      "title": "Gmail API release notes",
+      "url": "https://developers.google.com/workspace/gmail/release-notes"
+     },
+     {
+      "title": "Google Workspace Updates: MCP servers, CLI and standardized usage tiers now available (Nov 2026)",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html?hl=en"
+     }
+    ]
+   },
+   {
+    "id": "c3",
+    "text": "Internal limits authorization to members of the organization (others get org_internal), External is available to any Google Account, and Personal limits authorization to the creating account as a one-way choice that cannot be changed to or from External or Internal.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage App Audience (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/15549945?hl=en"
+     },
+     {
+      "title": "Get started with the Google Auth Platform (Google Cloud Help)",
+      "url": "https://support.google.com/cloud/answer/15544987"
+     }
+    ]
+   }
+  ],
+  "slack": [
+   {
+    "id": "c22",
+    "text": "To submit to the Slack Marketplace an app must be installed on 10 or more active workspaces (used in the past 28 days, sandboxes excluded); the guidelines also cite 20 monthly active users.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Slack Marketplace review guide",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide"
+     },
+     {
+      "title": "Distributing your app in the Slack Marketplace",
+      "url": "https://docs.slack.dev/slack-marketplace/distributing-your-app-in-the-slack-marketplace"
+     }
+    ]
+   },
+   {
+    "id": "c17",
+    "text": "Since May 29, 2025, conversations.history and conversations.replies for new commercially distributed non-Marketplace apps and new installations of existing ones are limited to 1 request per minute, with the limit parameter's maximum and default reduced to 15 objects.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Rate limit changes for non-Marketplace apps (changelog, May 29, 2025)",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps"
+     }
+    ]
+   },
+   {
+    "id": "c18",
+    "text": "Slack Marketplace apps and internal customer-built apps are not affected by the May 2025 rate-limit change; internal apps keep 50+ requests per minute and a 1,000-object maximum/default.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Rate limit changes for non-Marketplace apps (changelog, May 29, 2025)",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps"
+     },
+     {
+      "title": "Rate limits clarity (changelog, June 3, 2025)",
+      "url": "https://docs.slack.dev/changelog/2025/06/03/rate-limits-clarity"
+     }
+    ]
+   },
+   {
+    "id": "c34",
+    "text": "By default any workspace member can install apps; workspace owners can turn on app approval so members must request installs, restricted apps cannot be installed or requested, and some workspaces only allow Marketplace-listed apps.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage app approval for your workspace (Slack Help Center)",
+      "url": "https://slack.com/help/articles/222386767-Manage-app-approval-for-your-workspace"
+     },
+     {
+      "title": "Add apps to your Slack workspace (Slack Help Center)",
+      "url": "https://slack.com/help/articles/202035138-Add-apps-to-your-Slack-workspace"
+     },
+     {
+      "title": "App lifecycle & distribution",
+      "url": "https://docs.slack.dev/distribution"
+     }
+    ]
+   },
+   {
+    "id": "c35",
+    "text": "In Enterprise organisations app approval is enabled automatically for a workspace when an org owner has set an app management policy, and admins can approve or restrict requests via admin.apps.approve and admin.apps.restrict.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage app approval for your workspace (Slack Help Center)",
+      "url": "https://slack.com/help/articles/222386767-Manage-app-approval-for-your-workspace"
+     },
+     {
+      "title": "Managing app approvals (admins)",
+      "url": "https://docs.slack.dev/admins/managing-app-approvals"
+     }
+    ]
+   },
+   {
+    "id": "c30",
+    "text": "The API Terms define Commercial Distribution as any case where your app integrates with Slack APIs and users could pay fees, and require a separate agreement for it, which for most apps means submitting to the Marketplace, or else a partner agreement with Slack or Salesforce.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Slack API Terms of Service",
+      "url": "https://slack.com/terms-of-service/api"
+     },
+     {
+      "title": "Rate limit changes for non-Marketplace apps (changelog, May 29, 2025)",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps"
+     }
+    ]
+   },
+   {
+    "id": "c28",
+    "text": "The Slack Marketplace Agreement takes effect when you submit your app for review, and you may charge for the app before approval, including while working toward the minimum installation requirement.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Distributing your app in the Slack Marketplace",
+      "url": "https://docs.slack.dev/slack-marketplace/distributing-your-app-in-the-slack-marketplace"
+     }
+    ]
+   },
+   {
+    "id": "c36",
+    "text": "Org-wide deployment requires a bot scope and Opt-In under Org Level Apps (org_deploy_enabled: true); an Org Admin approves and installs the app, which is not added to any workspace until the admin chooses workspaces; org installs return is_enterprise_install: true.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Developing for Enterprise orgs",
+      "url": "https://docs.slack.dev/enterprise/developing-for-enterprise-orgs"
+     },
+     {
+      "title": "App lifecycle & distribution",
+      "url": "https://docs.slack.dev/distribution"
+     },
+     {
+      "title": "Installing with OAuth",
+      "url": "https://docs.slack.dev/authentication/installing-with-oauth"
+     }
+    ]
+   },
+   {
+    "id": "c7",
+    "text": "Slack's official docs do not state that a plain http://localhost redirect URL is accepted for standard server-side apps; with PKCE enabled, localhost redirects are treated as desktop redirects, which cannot request bot scopes.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Installing with OAuth",
+      "url": "https://docs.slack.dev/authentication/installing-with-oauth"
+     },
+     {
+      "title": "Using PKCE",
+      "url": "https://docs.slack.dev/authentication/using-pkce"
+     }
+    ]
+   },
+   {
+    "id": "c14",
+    "text": "The distribution checklist includes a 'Remove Hard Coded Information' item with a consent checkbox that must be ticked before Activate Public Distribution.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Creating a new Slack account and configuring the client app (AWS Glue docs)",
+      "url": "https://docs.aws.amazon.com/glue/latest/dg/slack-new-account-creation.html"
+     }
+    ]
+   },
+   {
+    "id": "c19",
+    "text": "The current docs.slack.dev changelog says the new limits will not be applied to existing installations of unlisted distributed apps, but earlier versions scheduled them for September 2, 2025 and then March 3, 2026.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Rate limit changes for non-Marketplace apps (changelog, May 29, 2025)",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps"
+     },
+     {
+      "title": "Slack developer changelog (api.slack.com)",
+      "url": "https://api.slack.com/changelog/2026-02-real-time-search-api"
+     },
+     {
+      "title": "Slack conversations.history rate limit: 1 request/minute (Conferbot)",
+      "url": "https://www.conferbot.com/blog/slack-conversations-history-rate-limit"
+     }
+    ]
+   },
+   {
+    "id": "c41",
+    "text": "Slack does not state how long it takes to create an app and run a first install; the first_test time range in this guide is an estimate.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Quickstart: app settings",
+      "url": "https://docs.slack.dev/app-management/quickstart-app-settings"
+     }
+    ]
+   },
+   {
+    "id": "c42",
+    "text": "A test install in the app's own workspace may not show the 1-request-per-minute limit, because the change targets commercially distributed apps and exempts internal customer-built apps.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Rate limit changes for non-Marketplace apps (changelog, May 29, 2025)",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps"
+     }
+    ]
+   }
+  ],
+  "hubspot": [
+   {
+    "id": "c21",
+    "text": "A marketplace-distribution OAuth app can be installed in up to 25 accounts (excluding developer test accounts) until it is reviewed and listed, and in unlimited accounts after listing. This applies to apps on platform 2025.2 or later from September 22, 2025.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage apps in HubSpot",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/manage-apps-in-hubspot"
+     },
+     {
+      "title": "New Marketplace Distribution App Install Limits (HubSpot Developer Changelog)",
+      "url": "https://developers.hubspot.com/changelog/new-marketplace-distribution-app-install-limits"
+     }
+    ]
+   },
+   {
+    "id": "c22",
+    "text": "Privately distributed OAuth apps install in up to 10 allowlisted accounts (100 for Solution Partners), and static-token apps install in 1 standard account and up to 10 developer test accounts.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Manage apps in HubSpot",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/manage-apps-in-hubspot"
+     },
+     {
+      "title": "New Marketplace Distribution App Install Limits (HubSpot Developer Changelog)",
+      "url": "https://developers.hubspot.com/changelog/new-marketplace-distribution-app-install-limits"
+     }
+    ]
+   },
+   {
+    "id": "c28",
+    "text": "Some apps let an AI interpret natural language and decide which CRM actions to take. To be listed, they must enforce user-level permissions (standard OAuth tokens are not sufficient) and be built either as an MCP auth app or as a project-based app with isUserLevel: true.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "HubSpot Marketplace restrictions",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/marketplace-restrictions"
+     },
+     {
+      "title": "App listing requirements in the HubSpot Marketplace",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/app-marketplace-listing-requirements"
+     }
+    ]
+   },
+   {
+    "id": "c30",
+    "text": "User-level access needs platformVersion 2026.09 and CLI 8.15.0, and is turned on with isUserLevel: true. Existing account-level apps cannot be migrated to it. User-level apps do not support webhooks, serverless functions, app cards, custom workflow actions or agent tools, and support only some REST APIs.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Configure user-level access for an app",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/user-level-apps"
+     }
+    ]
+   },
+   {
+    "id": "c25",
+    "text": "To be listed, an app must use OAuth as its sole authorization method, have at least 3 active installs from unique production accounts unaffiliated with the developer (with activity in the past 30 days), and use every scope it requests.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "App listing requirements in the HubSpot Marketplace",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/app-marketplace-listing-requirements"
+     }
+    ]
+   },
+   {
+    "id": "c29",
+    "text": "Three kinds of app are not eligible for listing: apps whose primary offering is brokering end-user OAuth tokens for third-party developers, developer-only infrastructure, and white-label integration infrastructure.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "HubSpot Marketplace restrictions",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/marketplace-restrictions"
+     }
+    ]
+   },
+   {
+    "id": "c1",
+    "text": "Creating new legacy public apps in HubSpot's UI was disabled on May 26, 2026 for accounts created on or after that date and on June 23, 2026 for existing accounts. New public app development should use the Projects-based app platform.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Legacy Public App Creation Sunset (HubSpot Developer Changelog)",
+      "url": "https://developers.hubspot.com/changelog/legacy-public-app-creation-sunset"
+     }
+    ]
+   },
+   {
+    "id": "c2",
+    "text": "Developer platform apps (v2025.2, v2026.03 and v2026.09) are created and deployed with the HubSpot CLI, and new legacy private and public apps can no longer be created.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Developer platform overview",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/overview"
+     }
+    ]
+   },
+   {
+    "id": "c19",
+    "text": "HubSpot refresh tokens do not expire and stay valid until the user uninstalls the app or the developer revokes them. A refresh can return a new refresh token, which should replace the old one.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Production-Ready OAuth Token Management for HubSpot Integrations (HubSpot Developers blog)",
+      "url": "https://developers.hubspot.com/blog/oauth-token-management-hubspot-integrations"
+     }
+    ]
+   },
+   {
+    "id": "c38",
+    "text": "HubSpot's v3 token endpoint spec accepts a code_verifier field, but the OAuth guides for regular apps do not document PKCE or a code_challenge parameter.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "OAuth token endpoint (v3 API reference)",
+      "url": "https://developers.hubspot.com/docs/api-reference/legacy/authentication/oauth-tokens/create-oauth-token"
+     },
+     {
+      "title": "OAuth Quickstart Guide",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/oauth/oauth-quickstart-guide"
+     }
+    ]
+   },
+   {
+    "id": "c44",
+    "text": "HubSpot states no duration for app setup or first test. The 1-3 hour first_test and 8-30 hour production active-work estimates here are inferred from the number of documented steps.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Create an app with the HubSpot CLI",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/create-an-app"
+     },
+     {
+      "title": "Quickstart",
+      "url": "https://developers.hubspot.com/docs/getting-started/quickstart"
+     }
+    ]
+   }
+  ],
+  "shopify": [
+   {
+    "id": "c12",
+    "text": "Public distribution allows installs on multiple stores and requires Shopify approval plus App Store registration. Custom distribution installs on a single store, on multiple stores in one Plus organization, or on development stores, needs no approval, and can't charge merchants through Shopify's billing.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "About app distribution",
+      "url": "https://shopify.dev/docs/apps/launch/distribution"
+     }
+    ]
+   },
+   {
+    "id": "c39",
+    "text": "Shopify's review process and submission pages describe the Draft, Submitted, Paused, Reviewed and Published statuses but state no review duration.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "App review process",
+      "url": "https://shopify.dev/docs/apps/launch/app-store-review/review-process"
+     },
+     {
+      "title": "Submit your app for review",
+      "url": "https://shopify.dev/docs/apps/launch/app-store-review/submit-app-for-review"
+     }
+    ]
+   },
+   {
+    "id": "c40",
+    "text": "In 2026, forum posts put App Store review at 5 to 10 business days for a first review (February), about 30 days according to a Shopify staff member (March 4), and up to 2 weeks or more than 5 weeks in developer reports (April thread).",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Community: Review Timeline for Unlisted Shopify App",
+      "url": "https://community.shopify.dev/t/review-timeline-for-unlisted-shopify-app/29152"
+     },
+     {
+      "title": "Community: App Store review updates: New tools to speed up submissions (Apr 20, 2026)",
+      "url": "https://community.shopify.dev/t/app-store-review-updates-new-tools-to-speed-up-submissions/33472"
+     },
+     {
+      "title": "Community: Longer App Store Review Times: What You Need to Know (Feb 26, 2026)",
+      "url": "https://community.shopify.dev/t/longer-app-store-review-times-what-you-need-to-know/31728"
+     }
+    ]
+   },
+   {
+    "id": "c41",
+    "text": "A Shopify staff reply (February 3, 2026) says unlisted public apps go through the same review as listed apps and can't be expedited.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Community: Review Timeline for Unlisted Shopify App",
+      "url": "https://community.shopify.dev/t/review-timeline-for-unlisted-shopify-app/29152"
+     }
+    ]
+   },
+   {
+    "id": "c45",
+    "text": "The IP allowlist is set in the Dev Dashboard under the app's Settings > IP allowlist > Manage. It accepts up to 250 IP addresses or CIDR ranges and up to 10 ASNs, isn't configurable in shopify.app.toml, and requests from addresses outside it fail with 403.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Restrict API access with an IP allowlist",
+      "url": "https://shopify.dev/docs/apps/build/dev-dashboard/ip-allowlist"
+     }
+    ]
+   },
+   {
+    "id": "c46",
+    "text": "Public apps without an IP allowlist had bulk operations blocked from November 12, 2026 and have been delisted and blocked from new installs since November 20, 2026. Merchant warnings start January 15, 2027, and Admin API requests fail from April 1, 2027.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Restrict API access with an IP allowlist",
+      "url": "https://shopify.dev/docs/apps/build/dev-dashboard/ip-allowlist"
+     },
+     {
+      "title": "Changelog: IP allowlists are now required for public apps (Nov 5, 2026)",
+      "url": "https://shopify.dev/changelog/posts/ip-allowlists-are-now-required-for-public-apps.md"
+     },
+     {
+      "title": "Developer blog: App security updates: IP allowlist is now required (Nov 5, 2026)",
+      "url": "https://shopify.dev/changelog/blog/app-security-updates-ip-allowlist-is-now-required.md"
+     }
+    ]
+   },
+   {
+    "id": "c47",
+    "text": "Custom apps installed on stores outside their organization need an IP allowlist for new installs from November 20, 2026, and for all installs from January 1, 2027. Apps installed only within your own organization aren't required to have one.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Restrict API access with an IP allowlist",
+      "url": "https://shopify.dev/docs/apps/build/dev-dashboard/ip-allowlist"
+     },
+     {
+      "title": "Changelog: IP allowlists are now required for custom apps installed outside your organization (Nov 11, 2026)",
+      "url": "https://shopify.dev/changelog/posts/ip-allowlists-are-now-required-for-custom-apps-installed-outside-your-organization.md"
+     }
+    ]
+   },
+   {
+    "id": "c48",
+    "text": "Composio Cloud sends OAuth authorization, token refresh and tool-call requests from 52.72.72.59, 54.243.138.89, 54.224.131.195 and 34.233.50.61 (/32), and tells developers who use their own OAuth app to add these to the service's allowlist.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Composio: Outbound IPs",
+      "url": "https://docs.composio.dev/docs/security/outbound-ips"
+     }
+    ]
+   },
+   {
+    "id": "c26",
+    "text": "Public apps created on or after April 1, 2026, and all apps (custom and merchant-created included) created on or after December 1, 2026, must use expiring offline access tokens.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "About offline access tokens",
+      "url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens/offline-access-tokens"
+     },
+     {
+      "title": "Changelog: Expiring offline access tokens required for new custom apps as of December 1, 2026 (Nov 19, 2026)",
+      "url": "https://shopify.dev/changelog/posts/expiring-offline-access-tokens-required-for-new-custom-apps-as-of-december-1-2026"
+     }
+    ]
+   },
+   {
+    "id": "c27",
+    "text": "Public apps still using non-expiring offline tokens are delisted and blocked from new installs on January 1, 2027, and their Admin API requests are rejected from April 1, 2027.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "About offline access tokens",
+      "url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens/offline-access-tokens"
+     },
+     {
+      "title": "Developer blog: App security updates: IP allowlist is now required (Nov 5, 2026)",
+      "url": "https://shopify.dev/changelog/blog/app-security-updates-ip-allowlist-is-now-required.md"
+     },
+     {
+      "title": "Changelog: Expiring offline access tokens required for all public apps as of January 1, 2027 (May 20, 2026)",
+      "url": "https://shopify.dev/changelog/posts/expiring-offline-access-tokens-required-for-all-public-apps-as-of-january-1-2027"
+     }
+    ]
+   },
+   {
+    "id": "c28",
+    "text": "App Store requirement 3.1.2 says public apps must use expiring offline access tokens for the GraphQL Admin API, and non-expiring offline tokens aren't permitted.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Shopify App Store requirements",
+      "url": "https://shopify.dev/docs/apps/launch/shopify-app-store/app-store-requirements"
+     }
+    ]
+   },
+   {
+    "id": "c49",
+    "text": "Composio's Shopify toolkit has no Composio-managed OAuth and lists OAUTH2 and S2S_OAUTH2 auth types. It asks for the Client ID and Client secret from the Dev Dashboard, the redirect URL https://backend.composio.dev/api/v1/auth-apps/add, the same scopes on the Shopify app as in the auth config, and the store's permanent myshopify.com subdomain at Connect Account.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Composio toolkit: Shopify",
+      "url": "https://docs.composio.dev/toolkits/shopify"
+     }
+    ]
+   },
+   {
+    "id": "c32",
+    "text": "Level 1 protected customer data excludes name, address, phone and email, and level 2 includes those fields. Public apps need review for both levels, custom apps always have both, and apps used only on development stores need no review submission.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Protected customer data",
+      "url": "https://shopify.dev/docs/apps/launch/protected-customer-data"
+     }
+    ]
+   },
+   {
+    "id": "c33",
+    "text": "Public apps request protected customer data in the Dev Dashboard under the app's Settings > Access requests > Protected customer data > Manage, selecting data and fields, giving reasons, and completing data protection details. Level 2 adds 7 requirements to the 9 for level 1.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Protected customer data",
+      "url": "https://shopify.dev/docs/apps/launch/protected-customer-data"
+     }
+    ]
+   }
+  ],
+  "x": [
+   {
+    "id": "c38",
+    "text": "Composio has no managed OAuth for Twitter (managed credentials removed as of February 2026). Its auth config needs the OAuth 2.0 Client id, Client secret and an Application Bearer Token from the same X app, Type of App 'Web App, Automated App or Bot', a public Website URL, and the callback https://backend.composio.dev/api/v1/auth-apps/add.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Composio Twitter toolkit",
+      "url": "https://docs.composio.dev/toolkits/twitter"
+     }
+    ]
+   },
+   {
+    "id": "c4",
+    "text": "X API v2 uses pay-per-usage pricing: credits are bought upfront in the Developer Console and deducted per request, with no subscriptions, contracts or minimum spend.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "X API pay-per-usage pricing and credits",
+      "url": "https://docs.x.com/x-api/getting-started/pricing"
+     },
+     {
+      "title": "Usage and Billing (post cap)",
+      "url": "https://docs.x.com/x-api/fundamentals/post-cap"
+     }
+    ]
+   },
+   {
+    "id": "c10",
+    "text": "X launched Pay-Per-Use pricing on Feb 6, 2026 (closed pilot announced Oct 20, 2025). Recently active Legacy Free tier users got a one-time $10 voucher, and Basic and Pro plans remain available, with existing subscribers able to opt in to Pay-Per-Use.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "X API changelog and release notes",
+      "url": "https://docs.x.com/changelog"
+     }
+    ]
+   },
+   {
+    "id": "c15",
+    "text": "The X Developer PPU Agreement says a verified phone number is required to purchase credits.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "X Developer PPU Agreement",
+      "url": "https://docs.x.com/developer-terms/ppu-agreement"
+     }
+    ]
+   },
+   {
+    "id": "c17",
+    "text": "When the credit balance is depleted, API requests fail, and v2 returns 402 Payment Required (credits-depleted) with a billing_url.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "X API pay-per-usage pricing and credits",
+      "url": "https://docs.x.com/x-api/getting-started/pricing"
+     },
+     {
+      "title": "Usage and Billing (post cap)",
+      "url": "https://docs.x.com/x-api/fundamentals/post-cap"
+     },
+     {
+      "title": "X API changelog and release notes",
+      "url": "https://docs.x.com/changelog"
+     }
+    ]
+   },
+   {
+    "id": "c33",
+    "text": "Since Feb 23, 2026, self-serve (pay-per-use) customers can only post replies via POST /2/tweets when the original author @mentioned the replying account or quoted one of its posts. API posts are limited to 1 cashtag, and Enterprise customers are exempt.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "X API changelog and release notes",
+      "url": "https://docs.x.com/changelog"
+     },
+     {
+      "title": "Manage Posts: integration guide (post creation restrictions)",
+      "url": "https://docs.x.com/x-api/posts/manage-tweets/integrate"
+     }
+    ]
+   },
+   {
+    "id": "c12",
+    "text": "The Developer Agreement (last updated April 27, 2026) says Pay-Per-Use, Basic and Pro plans are designed for hobbyists, commercial prototyping, initial development, early-stage integrations and apps with a limited number of end-users, and that use beyond this scope requires applying for an Enterprise plan.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "X Developer Agreement (last updated April 27, 2026)",
+      "url": "https://docs.x.com/developer-terms/agreement"
+     },
+     {
+      "title": "X Developer Policy",
+      "url": "https://docs.x.com/developer-terms/policy"
+     }
+    ]
+   },
+   {
+    "id": "c13",
+    "text": "No official source found defines how many end-users counts as 'a limited number of end-users'.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "X Developer Agreement (last updated April 27, 2026)",
+      "url": "https://docs.x.com/developer-terms/agreement"
+     }
+    ]
+   },
+   {
+    "id": "c14",
+    "text": "Enterprise access has custom pricing and is requested through the Enterprise Access Form (company details, use case, expected data volume); X publishes no Enterprise price or response time.",
+    "status": "documented",
+    "sources": [
+     {
+      "title": "Usage and Billing (post cap)",
+      "url": "https://docs.x.com/x-api/fundamentals/post-cap"
+     },
+     {
+      "title": "Enterprise Access Form",
+      "url": "https://docs.x.com/forms/enterprise-api-interest"
+     }
+    ]
+   },
+   {
+    "id": "c8",
+    "text": "Pay-per-usage plans are capped at 3 million Post reads per monthly billing cycle, and higher volume requires an Enterprise plan.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "X API pay-per-usage pricing and credits",
+      "url": "https://docs.x.com/x-api/getting-started/pricing"
+     },
+     {
+      "title": "Usage and Billing (post cap)",
+      "url": "https://docs.x.com/x-api/fundamentals/post-cap"
+     },
+     {
+      "title": "X Developer Platform landing page",
+      "url": "https://developer.x.com/"
+     }
+    ]
+   },
+   {
+    "id": "c11",
+    "text": "The old Basic and Pro subscriptions cost $200 and $5,000 per month respectively.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "X Developer Platform landing page",
+      "url": "https://developer.x.com/"
+     }
+    ]
+   },
+   {
+    "id": "c22",
+    "text": "X's own MCP documentation lists localhost callback URIs (http://localhost:8787/callback for Cursor Desktop and http://localhost:8080/callback for Claude Code), which conflicts with the Apps page advice to use 127.0.0.1 instead of localhost.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "MCP servers for the X API and X developer docs",
+      "url": "https://docs.x.com/tools/mcp"
+     },
+     {
+      "title": "X Ads MCP (app settings and OAuth notes)",
+      "url": "https://docs.x.com/x-ads-api/mcp"
+     },
+     {
+      "title": "Apps (credentials, OAuth 2.0 app types, callback URLs)",
+      "url": "https://docs.x.com/fundamentals/developer-apps"
+     }
+    ]
+   },
+   {
+    "id": "c29",
+    "text": "X's OAuth FAQ says access tokens are not explicitly expired, while the OAuth 2.0 docs say user access tokens expire after 2 hours.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "OAuth FAQ",
+      "url": "https://docs.x.com/fundamentals/authentication/faq"
+     },
+     {
+      "title": "OAuth 2.0 Authorization Code Flow with PKCE (reference)",
+      "url": "https://docs.x.com/fundamentals/authentication/oauth-2-0/authorization-code"
+     },
+     {
+      "title": "Migrate from OAuth 1.0a to OAuth 2.0",
+      "url": "https://docs.x.com/fundamentals/authentication/oauth-2-0/oauth-1-0a-token-exchange"
+     }
+    ]
+   },
+   {
+    "id": "c43",
+    "text": "No app review, scope review or approval step is documented before any X user can authorize a self-serve OAuth 2.0 app; the gate is prepaid credits and policy scope.",
+    "status": "uncertain",
+    "sources": [
+     {
+      "title": "Getting Access",
+      "url": "https://docs.x.com/x-api/getting-started/getting-access"
+     },
+     {
+      "title": "Apps (credentials, OAuth 2.0 app types, callback URLs)",
+      "url": "https://docs.x.com/fundamentals/developer-apps"
+     },
+     {
+      "title": "X Developer Agreement (last updated April 27, 2026)",
+      "url": "https://docs.x.com/developer-terms/agreement"
+     }
+    ]
+   }
+  ]
+ }
+}

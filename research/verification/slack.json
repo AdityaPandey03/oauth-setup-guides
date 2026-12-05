@@ -1,0 +1,97 @@
+{
+  "checkedAt": "2026-12-05",
+  "checker": "claude-opus-5-5 (verifier subagent)",
+  "results": [
+    {
+      "id": "c22",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "found": "Review guide: an app must be \"installed on 10 or more active workspaces\", meaning workspaces used in the past 28 days, or it is blocked from submitting. The distribution guide adds that sandboxes are excluded. It lists apps \"installed on less than 10 active workspaces and have less than 20 monthly active users\" as unsuitable.",
+      "fix": "Optional precision: the 20 MAU figure is part of a low-usage test joined by 'and' (changelog 2026/11/02). Discovery API security and compliance partners are exempt. The app must stay at 10 or more installed workspaces for the whole review (changelog 2026/09/01)."
+    },
+    {
+      "id": "c17",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+      "found": "As of May 29, 2025, new unlisted, commercially distributed apps and new installs of existing ones are limited to 1 request per minute on conversations.history and conversations.replies. \"The maximum and default for the limit parameter has been reduced to 15 objects.\"",
+      "fix": ""
+    },
+    {
+      "id": "c18",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+      "found": "\"This change will not impact Marketplace apps.\" Internal customer-built apps are not affected. For them the methods are limited to 50+ requests per minute, and the limit parameter max and default are 1,000 objects. The June 3, 2025 entry confirms internal apps keep their existing limits.",
+      "fix": ""
+    },
+    {
+      "id": "c34",
+      "verdict": "supported",
+      "checkedUrl": "https://slack.com/help/articles/202035138-Add-apps-to-your-Slack-workspace",
+      "found": "\"By default, any member of a Slack workspace can install an app.\" When app approval is on, members request installs, and restricted apps cannot be installed or requested (help article 222386767 says the same). docs.slack.dev/distribution says some workspaces may only allow apps listed in the Slack Marketplace.",
+      "fix": ""
+    },
+    {
+      "id": "c35",
+      "verdict": "supported",
+      "checkedUrl": "https://slack.com/help/articles/222386767-Manage-app-approval-for-your-workspace",
+      "found": "In an Enterprise org, app approval \"will automatically be enabled for your workspace if an org owner has set an app management policy\". The docs.slack.dev/admins/managing-app-approvals page says admin.apps.approve and admin.apps.restrict approve or restrict install requests. They are called by an app holding admin.apps:write that an org admin installs.",
+      "fix": "Optional precision: org admins approve or restrict through an app that holds the admin.apps:write scope and calls these methods. Installing such an app also turns on Approve apps for every workspace in the org."
+    },
+    {
+      "id": "c30",
+      "verdict": "supported",
+      "checkedUrl": "https://slack.com/terms-of-service/api",
+      "found": "Commercially Distribute means \"any situation where your Application integrates with Slack APIs and users could pay fees\". It requires a separate agreement with Slack or Salesforce. \"For most Applications\" that means submitting to the Marketplace and agreeing to the Marketplace Agreement; the alternative is a partner agreement with Slack or Salesforce.",
+      "fix": ""
+    },
+    {
+      "id": "c28",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.slack.dev/slack-marketplace/distributing-your-app-in-the-slack-marketplace",
+      "found": "\"The Slack Marketplace Agreement takes effect when you submit your app for review\". You may charge for the app and offer paid plans before approval, including while working toward the minimum installation requirement.",
+      "fix": ""
+    },
+    {
+      "id": "c36",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.slack.dev/enterprise/developing-for-enterprise-orgs",
+      "found": "\"A bot scope is required\" before you can Opt-In under Org Level Apps, which sets org_deploy_enabled: true in the manifest. The admin installs the app to the org, but it is not installed to any workspace until the admin adds workspaces. The oauth.v2.access response carries is_enterprise_install: true.",
+      "fix": ""
+    },
+    {
+      "id": "c7",
+      "verdict": "partly",
+      "checkedUrl": "https://docs.slack.dev/authentication/using-pkce",
+      "found": "The PKCE page says localhost redirects (e.g. http://localhost:8080/auth) are desktop redirects when PKCE is opted in, and \"Desktop redirects are not allowed to request bot scopes.\" It also says that if the app never enabled PKCE they are \"treated like a server redirect\". The installing-with-oauth page says redirect URIs must use HTTPS.",
+      "fix": "Say that the docs conflict rather than say they are silent. Installing with OAuth requires HTTPS redirect URLs, while Using PKCE says http://localhost redirects are treated as server redirects for apps that never enabled PKCE. With PKCE on, localhost redirects are desktop redirects, which cannot request bot scopes. Test http://localhost before relying on it."
+    },
+    {
+      "id": "c14",
+      "verdict": "partly",
+      "checkedUrl": "https://docs.aws.amazon.com/glue/latest/dg/slack-new-account-creation.html",
+      "found": "AWS (not Slack) says: under Manage Distribution > Share Your App with Other Workspaces, choose Remove Hard Coded Information, \"Provide consent and choose Active Public Distribution\". It doesn't say the consent is a checkbox or that it is mandatory. No docs.slack.dev page describing this item was found.",
+      "fix": "Keep it marked uncertain and attribute it to third-party docs (AWS Glue). Say you choose Remove Hard Coded Information and give consent before Activate Public Distribution. Drop 'checkbox' and 'must' unless confirmed in the Slack app settings UI."
+    },
+    {
+      "id": "c19",
+      "verdict": "supported",
+      "checkedUrl": "https://api.slack.com/changelog/2026-02-real-time-search-api",
+      "found": "The current docs.slack.dev entry says the new limits \"will not be applied to existing installations of unlisted, distributed applications\". The official api.slack.com changelog still carries the older text saying they would be applied \"on March 3, 2026\". An Aug 2025 Wayback copy of the docs.slack.dev entry (web.archive.org/web/20250810123316/...) gave September 2, 2025.",
+      "fix": "Can be upgraded from uncertain. Cite api.slack.com/changelog for the March 3, 2026 wording and the Wayback copy of the docs.slack.dev entry for September 2, 2025, instead of the Conferbot blog."
+    },
+    {
+      "id": "c41",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.slack.dev/app-management/quickstart-app-settings",
+      "found": "Neither this page nor docs.slack.dev/quickstart gives any time estimate for creating or installing an app.",
+      "fix": ""
+    },
+    {
+      "id": "c42",
+      "verdict": "partly",
+      "checkedUrl": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+      "found": "The premise holds: the change applies only to apps \"commercially distributed outside of the Marketplace\", and internal customer-built apps are not impacted. But neither this entry nor the conversations.history reference (which lists Tier 3: 50+ per minute) says whether an install in the developer's own workspace counts as internal.",
+      "fix": "Keep it marked uncertain. Add that Slack does not define whether a dev-workspace install of an app meant for distribution counts as internal. Note that new installs of unlisted distributed apps get the 1 request per minute limit immediately, so a passing test is not proof that production installs will behave the same."
+    }
+  ]
+}

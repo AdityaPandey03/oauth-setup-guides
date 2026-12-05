@@ -1,0 +1,104 @@
+{
+  "checkedAt": "2026-12-05",
+  "checker": "claude-opus-5-5 (verifier subagent)",
+  "results": [
+    {
+      "id": "c12",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/docs/apps/launch/distribution",
+      "found": "Comparison table: public apps install on multiple stores, approval Yes, and require App Store registration (one-time fee). Custom apps install on a single store, multiple stores in the same Plus organization, or development stores. Approval No, and they \"Can't charge merchants through Shopify's app billing system\".",
+      "fix": ""
+    },
+    {
+      "id": "c39",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/docs/apps/launch/app-store-review/review-process",
+      "found": "Review-process page names Draft, Submitted, Reviewed, Published, plus Paused, and gives no review duration. The submit-app-for-review page uses other labels (Submission limited, Waiting for review, cooldowns, a one-app-in-review limit) and also states no review duration.",
+      "fix": ""
+    },
+    {
+      "id": "c40",
+      "verdict": "partly",
+      "checkedUrl": "https://community.shopify.dev/t/app-store-review-updates-new-tools-to-speed-up-submissions/33472",
+      "found": "Feb 3 thread (29152): community member Doug_P (not staff) says 5-10 business days for the first review to start; Liam-Shopify (staff, Mar 4) says ~30 days. April thread (33472, opened Apr 20): developers report \"5+ weeks\", \"7+ weeks\", over a month, 40 days. \"Up to 2 weeks\" comes from a May 4 reply attributing that expectation to Shopify, not from a developer's own wait. The Feb 26 thread (31728) reports 18 days to 1-1.5 months.",
+      "fix": "Say the April thread's developer reports run from about 5 to 7+ weeks (40 days, over a month). Note that 'up to 2 weeks' is a May 4 reply quoting an unsourced Shopify expectation. Say the 5-10 business days came from a non-staff community member and was the wait before the first review started."
+    },
+    {
+      "id": "c41",
+      "verdict": "supported",
+      "checkedUrl": "https://community.shopify.dev/t/review-timeline-for-unlisted-shopify-app/29152",
+      "found": "Liam-Shopify (staff), Feb 3, 2026: unlisted apps \"are treated the same as listed apps\". He also wrote: \"There's currently no process to speed up a review for an unlisted app.\"",
+      "fix": ""
+    },
+    {
+      "id": "c45",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/docs/apps/build/dev-dashboard/ip-allowlist",
+      "found": "Dev Dashboard: open the app, click Settings, then Manage next to IP allowlist. Up to 250 addresses or ranges and up to 10 ASNs. The allowlist \"isn't part of your shopify.app.toml\". Requests from outside (or unverifiable) addresses fail with 403.",
+      "fix": ""
+    },
+    {
+      "id": "c46",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/changelog/blog/app-security-updates-ip-allowlist-is-now-required.md",
+      "found": "Blog (Nov 5, 2026): bulk queries/mutations blocked Nov 12, 2026; delisted and no new installs from Nov 20, 2026 (11:59 PM ET deadline); merchant warning Jan 15, 2027; Admin API requests fail April 1, 2027. The ip-allowlist docs page and the Nov 5 changelog give the Nov 12, Nov 20 and Jan 15 dates but not April 1, 2027. That date is only in the blog.",
+      "fix": ""
+    },
+    {
+      "id": "c47",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/changelog/posts/ip-allowlists-are-now-required-for-custom-apps-installed-outside-your-organization.md",
+      "found": "Changelog (Nov 11, 2026): custom apps on stores outside the organization need an allowlist for new installs from Nov 20, 2026 and for existing installs from Jan 1, 2027 (both 11:59 PM ET). Apps installed only within your own organization are listed as unaffected; the docs page says the same and only recommends it for them.",
+      "fix": ""
+    },
+    {
+      "id": "c48",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.composio.dev/docs/security/outbound-ips",
+      "found": "Lists 52.72.72.59/32, 54.243.138.89/32, 54.224.131.195/32, 34.233.50.61/32 for OAuth authorization, token refreshes and tool calls. Developers using their own OAuth app or credentials with an IP-restricted service should add all four (\"Add all four\"). BYOC/self-hosted deployments allowlist their own egress instead.",
+      "fix": ""
+    },
+    {
+      "id": "c26",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens/offline-access-tokens",
+      "found": "Docs: \"All apps created on or after December 1, 2026 must use expiring offline access tokens\"; for public apps \"the requirement began on April 1, 2026\". The Nov 19, 2026 changelog confirms the extension to new partner-created custom apps and merchant-created apps.",
+      "fix": ""
+    },
+    {
+      "id": "c27",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens/offline-access-tokens",
+      "found": "Docs: public apps still on non-expiring tokens \"are delisted and blocked from new installs on January 1, 2027\". GraphQL and REST Admin API requests are rejected from April 1, 2027. The Nov 5, 2026 blog matches. The older cited changelog (May 20, 2026) instead says such apps \"will receive authentication errors\" after Jan 1, 2027, with no delisting or April date.",
+      "fix": "Drop or caveat the May 20, 2026 changelog as a source: its earlier plan (authentication errors from Jan 1, 2027) conflicts with the current docs and blog."
+    },
+    {
+      "id": "c28",
+      "verdict": "partly",
+      "checkedUrl": "https://shopify.dev/docs/apps/launch/shopify-app-store/app-store-requirements",
+      "found": "Requirement 3.1.2 'Use expiring offline access tokens': public apps must use them \"for the GraphQL Admin API and REST Admin API\". \"Non-expiring offline access tokens aren't permitted.\"",
+      "fix": "Say 'for the GraphQL Admin API and REST Admin API'. The claim names only GraphQL."
+    },
+    {
+      "id": "c49",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.composio.dev/toolkits/shopify",
+      "found": "Composio-managed OAuth: No. Auth types OAUTH2 and S2S_OAUTH2. Create the app in the Shopify Dev Dashboard and copy the Client ID and secret from Settings. Redirect URL https://backend.composio.dev/api/v1/auth-apps/add. \"Select the same scopes on the Shopify app\" as in the auth config. At Connect Account, enter the permanent myshopify.com subdomain, not a custom domain.",
+      "fix": ""
+    },
+    {
+      "id": "c32",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/docs/apps/launch/protected-customer-data",
+      "found": "Level 1 excludes name, address, phone and email; level 2 includes them. Public apps: both levels require review. Custom apps: both always available (admin-created custom apps get level 1 always, level 2 varies by plan). Development-store-only apps: \"You don't need to submit for review.\"",
+      "fix": ""
+    },
+    {
+      "id": "c33",
+      "verdict": "supported",
+      "checkedUrl": "https://shopify.dev/docs/apps/launch/protected-customer-data",
+      "found": "Path: Apps > your app > Settings > Access requests > Protected customer data > Manage. Select customer data and fields with reasons, complete data protection details, save and submit. 9 level 1 requirements; level 2 adds 7 (backup encryption, test/prod separation, DLP, staff access limits, strong passwords, access log, incident response).",
+      "fix": ""
+    }
+  ]
+}

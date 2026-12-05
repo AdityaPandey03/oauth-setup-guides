@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+
+:root {
+  --bg: #fbfbfa;
+  --fg: #18181b;
+  --card: #ffffff;
+  --chip: #f4f4f5;
+  --line: #e4e4e7;
+  --track: #ececee;
+  --muted: #71717a;
+  --muted-strong: #3f3f46;
+  --ink: #27272a;
+  --accent: #4338ca;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0c0e;
+    --fg: #ececef;
+    --card: #141417;
+    --chip: #1f1f23;
+    --line: #2a2a30;
+    --track: #232328;
+    --muted: #9b9ba3;
+    --muted-strong: #c9c9cf;
+    --ink: #e4e4e7;
+    --accent: #a5b4fc;
+    color-scheme: dark;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  text-underline-offset: 2px;
+}
+a:hover {
+  text-decoration-color: var(--accent);
+}
+
+.stripes {
+  background-image: repeating-linear-gradient(-45deg, var(--muted) 0 3px, transparent 3px 7px);
+  opacity: 0.55;
+}
+.stripes-soft {
+  background-image: repeating-linear-gradient(-45deg, var(--chip) 0 4px, var(--card) 4px 8px);
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+.pulse-dot {
+  animation: pulse-dot 1.2s ease-in-out infinite;
+}

@@ -1,0 +1,104 @@
+{
+  "checkedAt": "2026-12-05",
+  "checker": "claude-opus-5-5 (verifier subagent)",
+  "results": [
+    {
+      "id": "c38",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.composio.dev/toolkits/twitter",
+      "found": "Page lists 'Composio-managed OAuth available? No' and says \"As of February 2026, Composio managed credentials for the Twitter toolkit have been removed.\" Auth config step: paste Client id, Client secret and the app-only Bearer Token into Application Bearer Token, all from the same X app. X app setup: Type of App = Web App, Automated App or Bot; enter a public Website URL; Callback URI = https://backend.composio.dev/api/v1/auth-apps/add.",
+      "fix": ""
+    },
+    {
+      "id": "c4",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/x-api/getting-started/pricing",
+      "found": "Pricing page: \"Purchase credits upfront in the Developer Console.\" Credits are deducted as you make API requests, and \"No contracts, subscriptions, or minimum spend.\" Usage and Billing page (x-api/fundamentals/post-cap) says X API v2 uses pay-per-usage pricing, with no monthly minimums. Note: reads are billed per resource returned, writes per request.",
+      "fix": ""
+    },
+    {
+      "id": "c10",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/changelog",
+      "found": "Feb 6, 2026 entry 'Launch of X API Pay-Per-Use pricing'. Oct 20, 2025 entry announced a limited closed pilot. Feb 6 entry: \"Recently active Legacy Free tier users receive a one-time $10 voucher.\" It also says Basic and Pro plans remain available and existing subscribers can opt in to Pay-Per-Use.",
+      "fix": ""
+    },
+    {
+      "id": "c15",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/developer-terms/ppu-agreement",
+      "found": "Introductory notice of the X Developer PPU Agreement: \"A verified phone number is required to purchase Credits.\" The page shows no last-updated date.",
+      "fix": ""
+    },
+    {
+      "id": "c17",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/x-api/fundamentals/post-cap",
+      "found": "Usage and Billing FAQ: \"API requests will fail until you purchase more credits.\" Pricing page: if the balance goes negative, requests are blocked until credits are added. Changelog entry dated Dec 2, 2026: the 402 Payment Required (.../credits-depleted) response includes \"billing_url\": \"https://console.x.com\". The billing_url field was added only on Dec 2, 2026.",
+      "fix": ""
+    },
+    {
+      "id": "c33",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/x-api/posts/manage-tweets/integrate",
+      "found": "Changelog, Feb 23, 2026 ('Addressing LLM-generated spam'): programmatic replies via POST /2/tweets are allowed only when the original author 'summoned' the replier by @mentioning that account or quoting one of its Posts. The change affects self-serve tiers only, and Enterprise is not impacted. The Manage Posts integration guide says the restrictions apply to self-serve (Pay Per Use) only, Enterprise is exempt, and \"Posts created via the API are limited to a maximum of 1 cashtag\". The changelog does not mention cashtags, and the guide gives no effective date for the cashtag limit.",
+      "fix": ""
+    },
+    {
+      "id": "c12",
+      "verdict": "partly",
+      "checkedUrl": "https://docs.x.com/developer-terms/agreement",
+      "found": "The Developer Agreement (Last Updated: April 27, 2026) §L 'Self-Serve Use' names only \"Pay-Per-Use access\", not Basic or Pro. It says that access is designed for hobbyists, commercial prototyping, initial development, early-stage X product integrations and apps with a limited number of end-users, and use beyond that requires applying for Enterprise. The wording \"The Pay-Per-Use, Basic, and Pro plans\" appears in §L of the separate X Developer PPU Agreement (docs.x.com/developer-terms/ppu-agreement, no date shown). The Developer Policy uses the Pay-Per-Use-only wording with 'limited end-users'.",
+      "fix": "Say the Developer Agreement (last updated April 27, 2026) describes Pay-Per-Use access as designed for hobbyists, commercial prototyping, initial development, early-stage X product integrations and apps with a limited number of end-users. Then say the X Developer PPU Agreement applies the same wording to Pay-Per-Use, Basic and Pro plans, and that use beyond this scope requires applying for Enterprise."
+    },
+    {
+      "id": "c13",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/developer-terms/agreement",
+      "found": "'A limited number of end-users' appears in Developer Agreement §L and §M and in PPU Agreement §L and §M, and the Developer Policy says 'limited end-users'. None gives a number or definition. A search of the full docs dump (docs.x.com/llms-full.txt) found the phrase only in these agreements, with no definition.",
+      "fix": ""
+    },
+    {
+      "id": "c14",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/forms/enterprise-api-interest",
+      "found": "The Enterprise Access Form page asks for \"company details, intended use case, expected data volume, and contact information\" and embeds a form hosted on help.x.com. The Usage and Billing page offers Enterprise \"For high-volume needs with custom pricing\". No Enterprise price or response time appears on the cited pages or in the full docs dump; docs only say the team 'will reach out', with no timeframe.",
+      "fix": ""
+    },
+    {
+      "id": "c8",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/x-api/getting-started/pricing",
+      "found": "Pricing page: \"Pay-per-usage plans are capped at 3 million Post reads per monthly billing cycle\" and, for higher volume, upgrade to an Enterprise plan. The Usage and Billing page also gives a monthly cap of 3 million Post reads. Conflicting official copy: the developer.x.com landing page markets pay-per-use as \"No monthly caps\", and the Oct 20, 2025 pilot changelog entry said 'no monthly object caps'. The landing page text was read from its JS bundle because WebFetch got HTTP 402. The docs pricing page is the specific, current statement.",
+      "fix": ""
+    },
+    {
+      "id": "c11",
+      "verdict": "partly",
+      "checkedUrl": "https://developer.x.com/",
+      "found": "The landing page is client-rendered: WebFetch got HTTP 402, so the text was read from the page's JS bundle. Its 'Pay-Per-Use vs. Subscription' section lists under 'Old Model' \"Fixed monthly fees ($200 or $5,000)\" but does not name the tiers. No docs.x.com page states Basic/Pro prices (searched llms-full.txt). X's devcommunity pilot announcement (linked from the Oct 20, 2025 changelog) reportedly names Basic $200 and Pro $5,000, but it blocks automated reading (403), so this was not verified. The Feb 6, 2026 changelog says Basic and Pro 'remain available', so they are not discontinued.",
+      "fix": "Say that developer.x.com describes the old subscription model as fixed monthly fees of $200 or $5,000, without naming the tiers on that page. Also say that Basic and Pro remain available to existing subscribers (changelog, Feb 6, 2026). Do not cite developer.x.com alone for the Basic=$200 / Pro=$5,000 mapping."
+    },
+    {
+      "id": "c22",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/tools/mcp",
+      "found": "The X MCP page lists Cursor (Desktop app) callback http://localhost:8787/callback, and the xurl bridge default redirect is http://localhost:8080/callback. The X Ads MCP page (x-ads-api/mcp) lists Claude Code as http://localhost:8080/callback. The Apps page says: \"For local development, use http://127.0.0.1 (not localhost)\". Note: the Claude Code entry is on the Ads MCP page, not tools/mcp. Both MCP pages say Grok Build must use 127.0.0.1, not localhost. No page says whether localhost callbacks actually fail.",
+      "fix": ""
+    },
+    {
+      "id": "c29",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/fundamentals/authentication/faq",
+      "found": "OAuth FAQ: \"Access tokens are not explicitly expired.\" The authorization-code page says the access token stays valid for two hours unless offline.access is used. The OAuth 1.0a to 2.0 migration page says OAuth 2.0 access tokens expire after 2 hours and 'OAuth 1.0a user tokens never expire'. The FAQ answer links to OAuth 1.0a token docs, so it most likely refers to OAuth 1.0a tokens. The conflict is apparent rather than real; the guide could say so.",
+      "fix": ""
+    },
+    {
+      "id": "c43",
+      "verdict": "supported",
+      "checkedUrl": "https://docs.x.com/x-api/getting-started/getting-access",
+      "found": "Getting Access and Apps pages describe these steps: sign in at console.x.com, accept the Developer Agreement and Policy, 'provide basic information about how you'll use the API', create an app (name, description, use case) and generate credentials. They describe no app, scope or approval review. A search of the docs dump found no 'app review' step. Nuances for the 'gate' wording: the Developer Agreement §II.A licenses API use \"as explicitly approved by X\", and §J lets X review use at any time and require a tier change. The PPU Agreement also requires a verified phone number to buy credits.",
+      "fix": ""
+    }
+  ]
+}

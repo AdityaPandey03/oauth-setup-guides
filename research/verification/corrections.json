@@ -1,0 +1,59 @@
+{
+  "_doc": "Manual corrections applied after the verifier's 'partly' / 'not_supported' verdicts. Each entry replaces claim fields; 'status' is what the claim becomes after the fix.",
+  "hubspot": {
+    "c28": {
+      "text": "Some apps let an AI interpret natural language and decide which CRM actions to take. To be listed, they must enforce user-level permissions (standard OAuth tokens are not sufficient) and be built either as an MCP auth app or as a project-based MCP app with isUserLevel: true.",
+      "status": "verified",
+      "why": "The page says 'project-based MCP app', not any project-based app."
+    }
+  },
+  "shopify": {
+    "c28": {
+      "text": "App Store requirement 3.1.2 says public apps must use expiring offline access tokens for the GraphQL Admin API and REST Admin API, and non-expiring offline tokens aren't permitted.",
+      "status": "verified",
+      "why": "The requirement covers the REST Admin API too."
+    },
+    "c40": {
+      "text": "Shopify publishes no App Store review time. 2026 forum reports vary: a community member (not staff) said 5 to 10 business days before a first review starts (February); a Shopify staff member said about 30 days (March 4); developers in an April thread reported 5 to 7+ weeks. A May 4 reply citing 'up to 2 weeks' gave no source.",
+      "status": "uncertain",
+      "why": "The posts say this, but they are community reports, so the timeline itself stays uncertain."
+    },
+    "c27": {
+      "sourceIds": [
+        "s2",
+        "s24"
+      ],
+      "status": "verified",
+      "why": "Dropped the May 20, 2026 changelog as a source: it describes an older plan that the current docs replaced."
+    }
+  },
+  "x": {
+    "c11": {
+      "text": "developer.x.com describes the old subscription model as fixed monthly fees of $200 or $5,000 without naming the tiers on that page; the Feb 6, 2026 changelog says Basic and Pro remain available to existing subscribers. Which price maps to which tier was not confirmed from an official page.",
+      "status": "uncertain",
+      "why": "The landing page gives the prices without tier names; the forum post that names them blocks automated reading."
+    },
+    "c12": {
+      "text": "The Developer Agreement (last updated April 27, 2026) describes Pay-Per-Use access as designed for hobbyists, commercial prototyping, initial development, early-stage integrations and apps with a limited number of end-users; the separate X Developer PPU Agreement applies the same wording to Pay-Per-Use, Basic and Pro plans, and use beyond this scope requires applying for Enterprise.",
+      "status": "verified",
+      "why": "The April 27, 2026 agreement names only Pay-Per-Use; the Basic/Pro wording is in the separate PPU Agreement."
+    }
+  },
+  "slack": {
+    "c7": {
+      "text": "Slack's docs conflict on localhost redirects: 'Installing with OAuth' requires HTTPS redirect URLs, while 'Using PKCE' says http://localhost redirects are treated as server redirects for apps that never enabled PKCE. With PKCE on, localhost redirects count as desktop redirects, which cannot request bot scopes.",
+      "status": "uncertain",
+      "why": "The docs are not silent; they conflict. Test localhost before relying on it."
+    },
+    "c14": {
+      "text": "A third-party guide (AWS Glue) says that under Manage Distribution you choose 'Remove Hard Coded Information' and give consent before Activate Public Distribution. No Slack page describing this item was found.",
+      "status": "uncertain",
+      "why": "The only source is AWS's guide; 'checkbox' and 'must' were not confirmed."
+    },
+    "c42": {
+      "text": "A test install in the app's own workspace may not show the 1-request-per-minute limit: the change targets apps commercially distributed outside the Marketplace and exempts internal customer-built apps, but Slack does not say whether a dev-workspace install of a distributed app counts as internal. New installs of unlisted distributed apps get the limit immediately, so a passing test is not proof that production installs will behave the same.",
+      "status": "uncertain",
+      "why": "The premise is documented; whether a dev-workspace install counts as internal is not."
+    }
+  }
+}

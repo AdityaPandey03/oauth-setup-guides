@@ -1,0 +1,4130 @@
+{
+ "source": "https://docs.composio.dev/toolkits/managed-auth.md",
+ "fetchedAt": "2026-12-04",
+ "managed": 139,
+ "byo": 548,
+ "toolkits": [
+  {
+   "name": "Aircall",
+   "slug": "AIRCALL",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/aircall"
+  },
+  {
+   "name": "Airtable",
+   "slug": "AIRTABLE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/airtable"
+  },
+  {
+   "name": "Apaleo",
+   "slug": "APALEO",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/apaleo"
+  },
+  {
+   "name": "Asana",
+   "slug": "ASANA",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/asana"
+  },
+  {
+   "name": "Attio",
+   "slug": "ATTIO",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/attio"
+  },
+  {
+   "name": "Basecamp",
+   "slug": "BASECAMP",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/basecamp"
+  },
+  {
+   "name": "Bitbucket",
+   "slug": "BITBUCKET",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/bitbucket"
+  },
+  {
+   "name": "Blackbaud",
+   "slug": "BLACKBAUD",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/blackbaud"
+  },
+  {
+   "name": "Boldsign",
+   "slug": "BOLDSIGN",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/boldsign"
+  },
+  {
+   "name": "Box",
+   "slug": "BOX",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/box"
+  },
+  {
+   "name": "Cal",
+   "slug": "CAL",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/cal"
+  },
+  {
+   "name": "Calendly",
+   "slug": "CALENDLY",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/calendly"
+  },
+  {
+   "name": "Canva",
+   "slug": "CANVA",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/canva"
+  },
+  {
+   "name": "Capsule CRM",
+   "slug": "CAPSULE_CRM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/capsule_crm"
+  },
+  {
+   "name": "ClickUp",
+   "slug": "CLICKUP",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/clickup"
+  },
+  {
+   "name": "Confluence",
+   "slug": "CONFLUENCE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/confluence"
+  },
+  {
+   "name": "Contentful",
+   "slug": "CONTENTFUL",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/contentful"
+  },
+  {
+   "name": "Crowdin",
+   "slug": "CROWDIN",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/crowdin"
+  },
+  {
+   "name": "Dart",
+   "slug": "DART",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/dart"
+  },
+  {
+   "name": "Daytona",
+   "slug": "DAYTONA",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/daytona"
+  },
+  {
+   "name": "Dialpad",
+   "slug": "DIALPAD",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/dialpad"
+  },
+  {
+   "name": "Discord",
+   "slug": "DISCORD",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/discord"
+  },
+  {
+   "name": "Discord Bot",
+   "slug": "DISCORDBOT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/discordbot"
+  },
+  {
+   "name": "Dropbox",
+   "slug": "DROPBOX",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/dropbox"
+  },
+  {
+   "name": "Dub",
+   "slug": "DUB",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/dub"
+  },
+  {
+   "name": "Dynamics 365",
+   "slug": "DYNAMICS365",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/dynamics365"
+  },
+  {
+   "name": "Eventbrite",
+   "slug": "EVENTBRITE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/eventbrite"
+  },
+  {
+   "name": "Excel",
+   "slug": "EXCEL",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/excel"
+  },
+  {
+   "name": "Exist",
+   "slug": "EXIST",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/exist"
+  },
+  {
+   "name": "Facebook",
+   "slug": "FACEBOOK",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/facebook"
+  },
+  {
+   "name": "Fathom",
+   "slug": "FATHOM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/fathom"
+  },
+  {
+   "name": "Figma",
+   "slug": "FIGMA",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/figma"
+  },
+  {
+   "name": "Freeagent",
+   "slug": "FREEAGENT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/freeagent"
+  },
+  {
+   "name": "FreshBooks",
+   "slug": "FRESHBOOKS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/freshbooks"
+  },
+  {
+   "name": "GitHub",
+   "slug": "GITHUB",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/github"
+  },
+  {
+   "name": "GitLab",
+   "slug": "GITLAB",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/gitlab"
+  },
+  {
+   "name": "Gmail",
+   "slug": "GMAIL",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/gmail"
+  },
+  {
+   "name": "Gong",
+   "slug": "GONG",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/gong"
+  },
+  {
+   "name": "Google Ads",
+   "slug": "GOOGLEADS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googleads"
+  },
+  {
+   "name": "Google AdSense",
+   "slug": "GOOGLE_ADSENSE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/google_adsense"
+  },
+  {
+   "name": "Google Analytics",
+   "slug": "GOOGLE_ANALYTICS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/google_analytics"
+  },
+  {
+   "name": "Google BigQuery",
+   "slug": "GOOGLEBIGQUERY",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googlebigquery"
+  },
+  {
+   "name": "Google Business Profile",
+   "slug": "GOOGLE_BUSINESS_PROFILE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/google_business_profile"
+  },
+  {
+   "name": "Google Calendar",
+   "slug": "GOOGLECALENDAR",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googlecalendar"
+  },
+  {
+   "name": "Google Classroom",
+   "slug": "GOOGLE_CLASSROOM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/google_classroom"
+  },
+  {
+   "name": "Google Docs",
+   "slug": "GOOGLEDOCS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googledocs"
+  },
+  {
+   "name": "Google Drive",
+   "slug": "GOOGLEDRIVE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googledrive"
+  },
+  {
+   "name": "Google Maps",
+   "slug": "GOOGLE_MAPS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/google_maps"
+  },
+  {
+   "name": "Google Meet",
+   "slug": "GOOGLEMEET",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googlemeet"
+  },
+  {
+   "name": "Google Photos",
+   "slug": "GOOGLEPHOTOS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googlephotos"
+  },
+  {
+   "name": "Google Search Console",
+   "slug": "GOOGLE_SEARCH_CONSOLE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/google_search_console"
+  },
+  {
+   "name": "Google Sheets",
+   "slug": "GOOGLESHEETS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googlesheets"
+  },
+  {
+   "name": "Google Slides",
+   "slug": "GOOGLESLIDES",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googleslides"
+  },
+  {
+   "name": "Google Super",
+   "slug": "GOOGLESUPER",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googlesuper"
+  },
+  {
+   "name": "Google Tasks",
+   "slug": "GOOGLETASKS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/googletasks"
+  },
+  {
+   "name": "Gorgias",
+   "slug": "GORGIAS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/gorgias"
+  },
+  {
+   "name": "Greenhouse",
+   "slug": "GREENHOUSE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/greenhouse"
+  },
+  {
+   "name": "Gumroad",
+   "slug": "GUMROAD",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/gumroad"
+  },
+  {
+   "name": "Harvest",
+   "slug": "HARVEST",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/harvest"
+  },
+  {
+   "name": "HubSpot",
+   "slug": "HUBSPOT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/hubspot"
+  },
+  {
+   "name": "Hugging Face",
+   "slug": "HUGGING_FACE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/hugging_face"
+  },
+  {
+   "name": "Instagram",
+   "slug": "INSTAGRAM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/instagram"
+  },
+  {
+   "name": "Intercom",
+   "slug": "INTERCOM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/intercom"
+  },
+  {
+   "name": "Jira",
+   "slug": "JIRA",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/jira"
+  },
+  {
+   "name": "Kit",
+   "slug": "KIT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/kit"
+  },
+  {
+   "name": "Linear",
+   "slug": "LINEAR",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/linear"
+  },
+  {
+   "name": "LinkedIn",
+   "slug": "LINKEDIN",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/linkedin"
+  },
+  {
+   "name": "Linkhut",
+   "slug": "LINKHUT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/linkhut"
+  },
+  {
+   "name": "Mailchimp",
+   "slug": "MAILCHIMP",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/mailchimp"
+  },
+  {
+   "name": "Meta Ads",
+   "slug": "METAADS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/metaads"
+  },
+  {
+   "name": "Microsoft 365",
+   "slug": "MICROSOFT_365",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_365"
+  },
+  {
+   "name": "Microsoft Bookings",
+   "slug": "MICROSOFT_BOOKINGS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_bookings"
+  },
+  {
+   "name": "Microsoft Fabric",
+   "slug": "MICROSOFT_FABRIC",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_fabric"
+  },
+  {
+   "name": "Microsoft OneNote",
+   "slug": "ONENOTE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/onenote"
+  },
+  {
+   "name": "Microsoft Planner",
+   "slug": "MICROSOFT_PLANNER",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_planner"
+  },
+  {
+   "name": "Microsoft Power Bi",
+   "slug": "MICROSOFT_POWER_BI",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_power_bi"
+  },
+  {
+   "name": "Microsoft PowerPoint",
+   "slug": "MICROSOFT_POWERPOINT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_powerpoint"
+  },
+  {
+   "name": "Microsoft Teams",
+   "slug": "MICROSOFT_TEAMS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_teams"
+  },
+  {
+   "name": "Microsoft To Do",
+   "slug": "MICROSOFT_TODO",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_todo"
+  },
+  {
+   "name": "Microsoft Word",
+   "slug": "MICROSOFT_WORD",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_word"
+  },
+  {
+   "name": "Miro",
+   "slug": "MIRO",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/miro"
+  },
+  {
+   "name": "Monday",
+   "slug": "MONDAY",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/monday"
+  },
+  {
+   "name": "Moneybird",
+   "slug": "MONEYBIRD",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/moneybird"
+  },
+  {
+   "name": "Mural",
+   "slug": "MURAL",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/mural"
+  },
+  {
+   "name": "NotebookLM",
+   "slug": "NOTEBOOK_LM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/notebook_lm"
+  },
+  {
+   "name": "Notion",
+   "slug": "NOTION",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/notion"
+  },
+  {
+   "name": "Omnisend",
+   "slug": "OMNISEND",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/omnisend"
+  },
+  {
+   "name": "OneDrive",
+   "slug": "ONE_DRIVE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/one_drive"
+  },
+  {
+   "name": "Outlook",
+   "slug": "OUTLOOK",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/outlook"
+  },
+  {
+   "name": "PagerDuty",
+   "slug": "PAGERDUTY",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/pagerduty"
+  },
+  {
+   "name": "Pinterest",
+   "slug": "PINTEREST",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/pinterest"
+  },
+  {
+   "name": "Pinterest Ads",
+   "slug": "PINTEREST_ADS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/pinterest_ads"
+  },
+  {
+   "name": "Prisma",
+   "slug": "PRISMA",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/prisma"
+  },
+  {
+   "name": "Productboard",
+   "slug": "PRODUCTBOARD",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/productboard"
+  },
+  {
+   "name": "Pushbullet",
+   "slug": "PUSHBULLET",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/pushbullet"
+  },
+  {
+   "name": "QuickBooks",
+   "slug": "QUICKBOOKS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/quickbooks"
+  },
+  {
+   "name": "Reddit",
+   "slug": "REDDIT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/reddit"
+  },
+  {
+   "name": "Reddit Ads",
+   "slug": "REDDIT_ADS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/reddit_ads"
+  },
+  {
+   "name": "Resend",
+   "slug": "RESEND",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/resend"
+  },
+  {
+   "name": "Roam",
+   "slug": "ROAM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/roam"
+  },
+  {
+   "name": "Salesforce",
+   "slug": "SALESFORCE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/salesforce"
+  },
+  {
+   "name": "Sentry",
+   "slug": "SENTRY",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/sentry"
+  },
+  {
+   "name": "Servicem8",
+   "slug": "SERVICEM8",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/servicem8"
+  },
+  {
+   "name": "SharePoint",
+   "slug": "SHARE_POINT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/share_point"
+  },
+  {
+   "name": "Shippo",
+   "slug": "SHIPPO",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/shippo"
+  },
+  {
+   "name": "Slack",
+   "slug": "SLACK",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/slack"
+  },
+  {
+   "name": "Slackbot",
+   "slug": "SLACKBOT",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/slackbot"
+  },
+  {
+   "name": "Splitwise",
+   "slug": "SPLITWISE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/splitwise"
+  },
+  {
+   "name": "Square",
+   "slug": "SQUARE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/square"
+  },
+  {
+   "name": "Stack Exchange",
+   "slug": "STACK_EXCHANGE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/stack_exchange"
+  },
+  {
+   "name": "Stripe",
+   "slug": "STRIPE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/stripe"
+  },
+  {
+   "name": "Supabase",
+   "slug": "SUPABASE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/supabase"
+  },
+  {
+   "name": "Ticketmaster",
+   "slug": "TICKETMASTER",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/ticketmaster"
+  },
+  {
+   "name": "Ticktick",
+   "slug": "TICKTICK",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/ticktick"
+  },
+  {
+   "name": "TikTok Ads",
+   "slug": "TIKTOK_ADS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/tiktok_ads"
+  },
+  {
+   "name": "Timely",
+   "slug": "TIMELY",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/timely"
+  },
+  {
+   "name": "Todoist",
+   "slug": "TODOIST",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/todoist"
+  },
+  {
+   "name": "Trello",
+   "slug": "TRELLO",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/trello"
+  },
+  {
+   "name": "Twitch",
+   "slug": "TWITCH",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/twitch"
+  },
+  {
+   "name": "Typeform",
+   "slug": "TYPEFORM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/typeform"
+  },
+  {
+   "name": "WakaTime",
+   "slug": "WAKATIME",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/wakatime"
+  },
+  {
+   "name": "Webex",
+   "slug": "WEBEX",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/webex"
+  },
+  {
+   "name": "WhatsApp",
+   "slug": "WHATSAPP",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/whatsapp"
+  },
+  {
+   "name": "Wrike",
+   "slug": "WRIKE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/wrike"
+  },
+  {
+   "name": "Yandex",
+   "slug": "YANDEX",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/yandex"
+  },
+  {
+   "name": "YNAB",
+   "slug": "YNAB",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/ynab"
+  },
+  {
+   "name": "YouTube",
+   "slug": "YOUTUBE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/youtube"
+  },
+  {
+   "name": "Zendesk",
+   "slug": "ZENDESK",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zendesk"
+  },
+  {
+   "name": "Zeplin",
+   "slug": "ZEPLIN",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zeplin"
+  },
+  {
+   "name": "Zoho",
+   "slug": "ZOHO",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho"
+  },
+  {
+   "name": "Zoho Bigin",
+   "slug": "ZOHO_BIGIN",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_bigin"
+  },
+  {
+   "name": "Zoho Books",
+   "slug": "ZOHO_BOOKS",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_books"
+  },
+  {
+   "name": "Zoho Desk",
+   "slug": "ZOHO_DESK",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_desk"
+  },
+  {
+   "name": "Zoho Inventory",
+   "slug": "ZOHO_INVENTORY",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_inventory"
+  },
+  {
+   "name": "Zoho Invoice",
+   "slug": "ZOHO_INVOICE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_invoice"
+  },
+  {
+   "name": "Zoho Mail",
+   "slug": "ZOHO_MAIL",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_mail"
+  },
+  {
+   "name": "Zoho Sign",
+   "slug": "ZOHO_SIGN",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_sign"
+  },
+  {
+   "name": "Zoho WorkDrive",
+   "slug": "ZOHO_WORK_DRIVE",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoho_work_drive"
+  },
+  {
+   "name": "Zoom",
+   "slug": "ZOOM",
+   "managedOAuth": true,
+   "docs": "https://docs.composio.dev/toolkits/zoom"
+  },
+  {
+   "name": "0xArchive MCP",
+   "slug": "0XARCHIVE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/0xarchive_mcp"
+  },
+  {
+   "name": "21RISK MCP",
+   "slug": "_21RISK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/_21risk_mcp"
+  },
+  {
+   "name": "21st MCP",
+   "slug": "21ST_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/21st_mcp"
+  },
+  {
+   "name": "2Chat MCP",
+   "slug": "_2CHAT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/_2chat_mcp"
+  },
+  {
+   "name": "ActivitySmith MCP",
+   "slug": "ACTIVITYSMITH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/activitysmith_mcp"
+  },
+  {
+   "name": "Acuity Scheduling",
+   "slug": "ACUITY_SCHEDULING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/acuity_scheduling"
+  },
+  {
+   "name": "AdMakeAI MCP",
+   "slug": "ADMAKEAI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/admakeai_mcp"
+  },
+  {
+   "name": "Adobe Marketing Agent MCP",
+   "slug": "ADOBE_MARKETING_AGENT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/adobe_marketing_agent_mcp"
+  },
+  {
+   "name": "AdRoll",
+   "slug": "ADROLL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/adroll"
+  },
+  {
+   "name": "AeroLeads MCP",
+   "slug": "AEROLEADS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/aeroleads_mcp"
+  },
+  {
+   "name": "Affinda MCP",
+   "slug": "AFFINDA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/affinda_mcp"
+  },
+  {
+   "name": "Affinity",
+   "slug": "AFFINITY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/affinity"
+  },
+  {
+   "name": "Agency Handy MCP",
+   "slug": "AGENCYHANDY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/agencyhandy_mcp"
+  },
+  {
+   "name": "AgentMail MCP",
+   "slug": "AGENT_MAIL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/agent_mail_mcp"
+  },
+  {
+   "name": "Agenty MCP",
+   "slug": "AGENTY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/agenty_mcp"
+  },
+  {
+   "name": "Aha!",
+   "slug": "AHA",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/aha"
+  },
+  {
+   "name": "Ahrefs",
+   "slug": "AHREFS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ahrefs"
+  },
+  {
+   "name": "Ahrefs MCP",
+   "slug": "AHREFS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ahrefs_mcp"
+  },
+  {
+   "name": "AI/ML API MCP",
+   "slug": "AI_ML_API_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ai_ml_api_mcp"
+  },
+  {
+   "name": "Aikido Security",
+   "slug": "AIKIDO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/aikido"
+  },
+  {
+   "name": "Airbridge MCP",
+   "slug": "AIRBRIDGE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/airbridge_mcp"
+  },
+  {
+   "name": "AirOps MCP",
+   "slug": "AIROPS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/airops_mcp"
+  },
+  {
+   "name": "Airtable MCP",
+   "slug": "AIRTABLE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/airtable_mcp"
+  },
+  {
+   "name": "Algomo MCP",
+   "slug": "ALGOMO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/algomo_mcp"
+  },
+  {
+   "name": "Alpaca",
+   "slug": "ALPACA",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/alpaca"
+  },
+  {
+   "name": "Alpic MCP",
+   "slug": "ALPIC_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/alpic_mcp"
+  },
+  {
+   "name": "AltText.ai MCP",
+   "slug": "ALTTEXT_AI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/alttext_ai_mcp"
+  },
+  {
+   "name": "Amplitude MCP",
+   "slug": "AMPLITUDE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/amplitude_mcp"
+  },
+  {
+   "name": "Anam MCP",
+   "slug": "ANAM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/anam_mcp"
+  },
+  {
+   "name": "Anaplan",
+   "slug": "ANAPLAN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/anaplan"
+  },
+  {
+   "name": "Anchor Browser MCP",
+   "slug": "ANCHOR_BROWSER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/anchor_browser_mcp"
+  },
+  {
+   "name": "AnnounceKit MCP",
+   "slug": "ANNOUNCEKIT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/announcekit_mcp"
+  },
+  {
+   "name": "Apify MCP",
+   "slug": "APIFY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/apify_mcp"
+  },
+  {
+   "name": "APIVerve MCP",
+   "slug": "APIVERVE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/apiverve_mcp"
+  },
+  {
+   "name": "Apollo MCP",
+   "slug": "APOLLO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/apollo_mcp"
+  },
+  {
+   "name": "Appwrite MCP",
+   "slug": "APPWRITE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/appwrite_mcp"
+  },
+  {
+   "name": "Arcjet MCP",
+   "slug": "ARCJET_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/arcjet_mcp"
+  },
+  {
+   "name": "AssemblyAI MCP",
+   "slug": "ASSEMBLYAI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/assemblyai_mcp"
+  },
+  {
+   "name": "Atlassian MCP",
+   "slug": "ATLASSIAN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/atlassian_mcp"
+  },
+  {
+   "name": "Attio MCP",
+   "slug": "ATTIO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/attio_mcp"
+  },
+  {
+   "name": "AudD MCP",
+   "slug": "AUDD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/audd_mcp"
+  },
+  {
+   "name": "Audioscrape MCP",
+   "slug": "AUDIOSCRAPE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/audioscrape_mcp"
+  },
+  {
+   "name": "AWeber",
+   "slug": "AWEBER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/aweber"
+  },
+  {
+   "name": "Axiom MCP",
+   "slug": "AXIOM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/axiom_mcp"
+  },
+  {
+   "name": "Azure Blob Storage",
+   "slug": "AZURE_BLOB_STORAGE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/azure_blob_storage"
+  },
+  {
+   "name": "Azure DevOps",
+   "slug": "AZURE_DEVOPS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/azure_devops"
+  },
+  {
+   "name": "Azure Monitor Activity Log",
+   "slug": "AZURE_MONITOR_ACTIVITY_LOG",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/azure_monitor_activity_log"
+  },
+  {
+   "name": "BambooHR",
+   "slug": "BAMBOOHR",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bamboohr"
+  },
+  {
+   "name": "BankConv MCP",
+   "slug": "BANKCONV_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bankconv_mcp"
+  },
+  {
+   "name": "Baserow MCP",
+   "slug": "BASEROW_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/baserow_mcp"
+  },
+  {
+   "name": "Beatview MCP",
+   "slug": "BEATVIEW_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/beatview_mcp"
+  },
+  {
+   "name": "beehiiv MCP",
+   "slug": "BEEHIIV_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/beehiiv_mcp"
+  },
+  {
+   "name": "Beeminder",
+   "slug": "BEEMINDER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/beeminder"
+  },
+  {
+   "name": "Better Stack MCP",
+   "slug": "BETTER_STACK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/better_stack_mcp"
+  },
+  {
+   "name": "bexio",
+   "slug": "BEXIO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bexio"
+  },
+  {
+   "name": "BigCommerce",
+   "slug": "BIGCOMMERCE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bigcommerce"
+  },
+  {
+   "name": "BillingMart MCP",
+   "slug": "BILLINGMART_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/billingmart_mcp"
+  },
+  {
+   "name": "Bird MCP",
+   "slug": "BIRD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bird_mcp"
+  },
+  {
+   "name": "Bitly",
+   "slug": "BITLY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bitly"
+  },
+  {
+   "name": "Bitquery MCP",
+   "slug": "BITQUERY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bitquery_mcp"
+  },
+  {
+   "name": "Bitwarden",
+   "slug": "BITWARDEN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bitwarden"
+  },
+  {
+   "name": "Blackboard",
+   "slug": "BLACKBOARD",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/blackboard"
+  },
+  {
+   "name": "Blitz API MCP",
+   "slug": "BLITZ_API_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/blitz_api_mcp"
+  },
+  {
+   "name": "Bluebox MCP",
+   "slug": "BLUEBOX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/bluebox_mcp"
+  },
+  {
+   "name": "Borneo",
+   "slug": "BORNEO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/borneo"
+  },
+  {
+   "name": "Box MCP",
+   "slug": "BOX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/box_mcp"
+  },
+  {
+   "name": "Braintrust MCP",
+   "slug": "BRAINTRUST_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/braintrust_mcp"
+  },
+  {
+   "name": "Brevo",
+   "slug": "BREVO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/brevo"
+  },
+  {
+   "name": "Brex",
+   "slug": "BREX",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/brex"
+  },
+  {
+   "name": "Bright Data MCP",
+   "slug": "BRIGHTDATA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/brightdata_mcp"
+  },
+  {
+   "name": "Buddy.Works",
+   "slug": "BUDDY_WORKS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/buddy_works"
+  },
+  {
+   "name": "Buffer",
+   "slug": "BUFFER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/buffer"
+  },
+  {
+   "name": "Calendly MCP",
+   "slug": "CALENDLY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/calendly_mcp"
+  },
+  {
+   "name": "Candid MCP",
+   "slug": "CANDID_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/candid_mcp"
+  },
+  {
+   "name": "Canva MCP",
+   "slug": "CANVA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/canva_mcp"
+  },
+  {
+   "name": "Canvas",
+   "slug": "CANVAS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/canvas"
+  },
+  {
+   "name": "Carbon Voice MCP",
+   "slug": "CARBON_VOICE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/carbon_voice_mcp"
+  },
+  {
+   "name": "Carbone MCP",
+   "slug": "CARBONE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/carbone_mcp"
+  },
+  {
+   "name": "Cardboard MCP",
+   "slug": "CARDBOARD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cardboard_mcp"
+  },
+  {
+   "name": "Carta",
+   "slug": "CARTA",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/carta"
+  },
+  {
+   "name": "Cashfree MCP",
+   "slug": "CASHFREE_PAYMENTS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cashfree_payments_mcp"
+  },
+  {
+   "name": "Ceramic MCP",
+   "slug": "CERAMIC_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ceramic_mcp"
+  },
+  {
+   "name": "ChartMogul MCP",
+   "slug": "CHARTMOGUL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/chartmogul_mcp"
+  },
+  {
+   "name": "Chatfuel MCP",
+   "slug": "CHATFUEL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/chatfuel_mcp"
+  },
+  {
+   "name": "Circleback MCP",
+   "slug": "CIRCLEBACK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/circleback_mcp"
+  },
+  {
+   "name": "Clarify MCP",
+   "slug": "CLARIFY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clarify_mcp"
+  },
+  {
+   "name": "Clay MCP",
+   "slug": "CLAY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clay_mcp"
+  },
+  {
+   "name": "Clerkfield MCP",
+   "slug": "CLERKFIELD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clerkfield_mcp"
+  },
+  {
+   "name": "CleverReach",
+   "slug": "CLEVERREACH",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cleverreach"
+  },
+  {
+   "name": "ClickFunnels 2.0",
+   "slug": "CLICKFUNNELS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clickfunnels"
+  },
+  {
+   "name": "ClickHouse MCP",
+   "slug": "CLICKHOUSE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clickhouse_mcp"
+  },
+  {
+   "name": "ClickUp MCP",
+   "slug": "CLICKUP_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clickup_mcp"
+  },
+  {
+   "name": "Clientify MCP",
+   "slug": "CLIENTIFY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clientify_mcp"
+  },
+  {
+   "name": "Clio Manage",
+   "slug": "CLIO_MANAGE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clio_manage"
+  },
+  {
+   "name": "Clockify",
+   "slug": "CLOCKIFY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clockify"
+  },
+  {
+   "name": "Close MCP",
+   "slug": "CLOSE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/close_mcp"
+  },
+  {
+   "name": "Cloud 66",
+   "slug": "CLOUD_66",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cloud_66"
+  },
+  {
+   "name": "Cloudflare MCP",
+   "slug": "CLOUDFLARE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cloudflare_mcp"
+  },
+  {
+   "name": "Cloudinary Analysis MCP",
+   "slug": "CLOUDINARY_ANALYSIS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cloudinary_analysis_mcp"
+  },
+  {
+   "name": "Clover",
+   "slug": "CLOVER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clover"
+  },
+  {
+   "name": "Clueso MCP",
+   "slug": "CLUESO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/clueso_mcp"
+  },
+  {
+   "name": "Coinbase Agents MCP",
+   "slug": "COINBASE_AGENTS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/coinbase_agents_mcp"
+  },
+  {
+   "name": "Coinbase Wallet MCP",
+   "slug": "COINBASE_WALLET_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/coinbase_wallet_mcp"
+  },
+  {
+   "name": "Commerce Layer",
+   "slug": "COMMERCE_LAYER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/commerce_layer"
+  },
+  {
+   "name": "Common Room MCP",
+   "slug": "COMMON_ROOM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/common_room_mcp"
+  },
+  {
+   "name": "Conqueror MCP",
+   "slug": "CONQUEROR_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/conqueror_mcp"
+  },
+  {
+   "name": "Consensus MCP",
+   "slug": "CONSENSUS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/consensus_mcp"
+  },
+  {
+   "name": "Constant Contact",
+   "slug": "CONSTANT_CONTACT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/constant_contact"
+  },
+  {
+   "name": "Contacts+",
+   "slug": "CONTACTS_PLUS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/contacts_plus"
+  },
+  {
+   "name": "Contentful MCP",
+   "slug": "CONTENTFUL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/contentful_mcp"
+  },
+  {
+   "name": "Contentsquare MCP",
+   "slug": "CONTENTSQUARE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/contentsquare_mcp"
+  },
+  {
+   "name": "Coupa",
+   "slug": "COUPA",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/coupa"
+  },
+  {
+   "name": "Cradl AI",
+   "slug": "CRADL_AI",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cradl_ai"
+  },
+  {
+   "name": "Craft MCP",
+   "slug": "CRAFT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/craft_mcp"
+  },
+  {
+   "name": "Creatify MCP",
+   "slug": "CREATIFY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/creatify_mcp"
+  },
+  {
+   "name": "Creatomate MCP",
+   "slug": "CREATOMATE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/creatomate_mcp"
+  },
+  {
+   "name": "CrowdStrike Falcon",
+   "slug": "CROWDSTRIKE_FALCON",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/crowdstrike_falcon"
+  },
+  {
+   "name": "Customer.io MCP",
+   "slug": "CUSTOMERIO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/customerio_mcp"
+  },
+  {
+   "name": "Cypress MCP",
+   "slug": "CYPRESS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/cypress_mcp"
+  },
+  {
+   "name": "D2L Brightspace",
+   "slug": "D2LBRIGHTSPACE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/d2lbrightspace"
+  },
+  {
+   "name": "Data Galactica MCP",
+   "slug": "DATAGALACTICA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/datagalactica_mcp"
+  },
+  {
+   "name": "Databox MCP",
+   "slug": "DATABOX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/databox_mcp"
+  },
+  {
+   "name": "Databricks",
+   "slug": "DATABRICKS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/databricks"
+  },
+  {
+   "name": "Datadog",
+   "slug": "DATADOG",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/datadog"
+  },
+  {
+   "name": "Datadog MCP",
+   "slug": "DATADOG_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/datadog_mcp"
+  },
+  {
+   "name": "DataForB2B MCP",
+   "slug": "DATAFORB2B_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/dataforb2b_mcp"
+  },
+  {
+   "name": "dbt Cloud",
+   "slug": "DBT_CLOUD",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/dbt_cloud"
+  },
+  {
+   "name": "Deel",
+   "slug": "DEEL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/deel"
+  },
+  {
+   "name": "DeepL MCP",
+   "slug": "DEEPL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/deepl_mcp"
+  },
+  {
+   "name": "Deputy",
+   "slug": "DEPUTY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/deputy"
+  },
+  {
+   "name": "Descope MCP",
+   "slug": "DESCOPE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/descope_mcp"
+  },
+  {
+   "name": "Descript MCP",
+   "slug": "DESCRIPT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/descript_mcp"
+  },
+  {
+   "name": "Details MCP",
+   "slug": "DETAILS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/details_mcp"
+  },
+  {
+   "name": "Deutero MCP",
+   "slug": "DEUTERO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/deutero_mcp"
+  },
+  {
+   "name": "DevCycle",
+   "slug": "DEV_CYCLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/dev_cycle"
+  },
+  {
+   "name": "DevCycle MCP",
+   "slug": "DEVCYCLE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/devcycle_mcp"
+  },
+  {
+   "name": "DigitalOcean",
+   "slug": "DIGITAL_OCEAN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/digital_ocean"
+  },
+  {
+   "name": "DigitalOcean MCP",
+   "slug": "DIGITALOCEAN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/digitalocean_mcp"
+  },
+  {
+   "name": "Disqus",
+   "slug": "DISQUS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/disqus"
+  },
+  {
+   "name": "DocsAutomator MCP",
+   "slug": "DOCSAUTOMATOR_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/docsautomator_mcp"
+  },
+  {
+   "name": "DocuPost MCP",
+   "slug": "DOCUPOST_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/docupost_mcp"
+  },
+  {
+   "name": "DocuSign",
+   "slug": "DOCUSIGN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/docusign"
+  },
+  {
+   "name": "DoneThat MCP",
+   "slug": "DONETHAT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/donethat_mcp"
+  },
+  {
+   "name": "Dribbble",
+   "slug": "DRIBBBLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/dribbble"
+  },
+  {
+   "name": "Dropbox Sign",
+   "slug": "DROPBOX_SIGN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/dropbox_sign"
+  },
+  {
+   "name": "Dynatrace",
+   "slug": "DYNATRACE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/dynatrace"
+  },
+  {
+   "name": "Earnings Feed MCP",
+   "slug": "EARNINGSFEED_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/earningsfeed_mcp"
+  },
+  {
+   "name": "Easy Email Verification MCP",
+   "slug": "EASY_EMAIL_VERIFICATION_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/easy_email_verification_mcp"
+  },
+  {
+   "name": "eBay",
+   "slug": "EBAY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ebay"
+  },
+  {
+   "name": "Educaplay MCP",
+   "slug": "EDUCAPLAY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/educaplay_mcp"
+  },
+  {
+   "name": "Egnyte",
+   "slug": "EGNYTE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/egnyte"
+  },
+  {
+   "name": "Elastic Email MCP",
+   "slug": "ELASTICEMAIL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/elasticemail_mcp"
+  },
+  {
+   "name": "Elead",
+   "slug": "ELEAD",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/elead"
+  },
+  {
+   "name": "Elfsight MCP",
+   "slug": "ELFSIGHT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/elfsight_mcp"
+  },
+  {
+   "name": "Emelia MCP",
+   "slug": "EMELIA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/emelia_mcp"
+  },
+  {
+   "name": "Enhancv MCP",
+   "slug": "ENHANCV_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/enhancv_mcp"
+  },
+  {
+   "name": "Epic Games",
+   "slug": "EPIC_GAMES",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/epic_games"
+  },
+  {
+   "name": "Era Context MCP",
+   "slug": "ERA_CONTEXT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/era_context_mcp"
+  },
+  {
+   "name": "Eraser MCP",
+   "slug": "ERASER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/eraser_mcp"
+  },
+  {
+   "name": "Everhour MCP",
+   "slug": "EVERHOUR_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/everhour_mcp"
+  },
+  {
+   "name": "Expo MCP",
+   "slug": "EXPO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/expo_mcp"
+  },
+  {
+   "name": "Extend MCP",
+   "slug": "EXTEND_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/extend_mcp"
+  },
+  {
+   "name": "FairValid MCP",
+   "slug": "FAIRVALID_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/fairvalid_mcp"
+  },
+  {
+   "name": "Fathom MCP",
+   "slug": "FATHOM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/fathom_mcp"
+  },
+  {
+   "name": "Fellow.ai MCP",
+   "slug": "FELLOW_AI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/fellow_ai_mcp"
+  },
+  {
+   "name": "Felt MCP",
+   "slug": "FELT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/felt_mcp"
+  },
+  {
+   "name": "Fever MCP",
+   "slug": "FEVER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/fever_mcp"
+  },
+  {
+   "name": "Financial Datasets AI MCP",
+   "slug": "FINANCIAL_DATASETS_AI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/financial_datasets_ai_mcp"
+  },
+  {
+   "name": "FineGuide MCP",
+   "slug": "FINEGUIDE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/fineguide_mcp"
+  },
+  {
+   "name": "FLORA MCP",
+   "slug": "FLORA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/flora_mcp"
+  },
+  {
+   "name": "Flowstep MCP",
+   "slug": "FLOWSTEP_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/flowstep_mcp"
+  },
+  {
+   "name": "folk MCP",
+   "slug": "FOLK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/folk_mcp"
+  },
+  {
+   "name": "Follow Up Boss",
+   "slug": "FOLLOW_UP_BOSS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/follow_up_boss"
+  },
+  {
+   "name": "Formcarry MCP",
+   "slug": "FORMCARRY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/formcarry_mcp"
+  },
+  {
+   "name": "Fotor MCP",
+   "slug": "FOTOR_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/fotor_mcp"
+  },
+  {
+   "name": "Frame.io V4",
+   "slug": "FRAME_IO_V4",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/frame_io_v4"
+  },
+  {
+   "name": "Frameo MCP",
+   "slug": "FRAMEO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/frameo_mcp"
+  },
+  {
+   "name": "Framer MCP",
+   "slug": "FRAMER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/framer_mcp"
+  },
+  {
+   "name": "freee",
+   "slug": "FREEE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/freee"
+  },
+  {
+   "name": "Freshsales",
+   "slug": "FRESHSALES",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/freshsales"
+  },
+  {
+   "name": "Front",
+   "slug": "FRONT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/front"
+  },
+  {
+   "name": "FuseAI MCP",
+   "slug": "FUSEAI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/fuseai_mcp"
+  },
+  {
+   "name": "Gagelist",
+   "slug": "GAGELIST",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/gagelist"
+  },
+  {
+   "name": "Gender API MCP",
+   "slug": "GENDER_API_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/gender_api_mcp"
+  },
+  {
+   "name": "GetResponse",
+   "slug": "GETRESPONSE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/getresponse"
+  },
+  {
+   "name": "GetResponse MCP",
+   "slug": "GETRESPONSE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/getresponse_mcp"
+  },
+  {
+   "name": "GitBook MCP",
+   "slug": "GITBOOK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/gitbook_mcp"
+  },
+  {
+   "name": "Glen MCP",
+   "slug": "GLEN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/glen_mcp"
+  },
+  {
+   "name": "Glide MCP",
+   "slug": "GLIDE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/glide_mcp"
+  },
+  {
+   "name": "GoCardless MCP",
+   "slug": "GOCARDLESS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/gocardless_mcp"
+  },
+  {
+   "name": "Google Admin",
+   "slug": "GOOGLE_ADMIN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_admin"
+  },
+  {
+   "name": "Google Apps Script",
+   "slug": "GOOGLE_APPS_SCRIPT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_apps_script"
+  },
+  {
+   "name": "Google Chat",
+   "slug": "GOOGLE_CHAT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_chat"
+  },
+  {
+   "name": "Google Cloud Console",
+   "slug": "GOOGLE_CLOUD_CONSOLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_cloud_console"
+  },
+  {
+   "name": "Google Cloud Logging",
+   "slug": "GOOGLE_CLOUD_LOGGING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_cloud_logging"
+  },
+  {
+   "name": "Google Data Studio",
+   "slug": "GOOGLE_DATA_STUDIO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_data_studio"
+  },
+  {
+   "name": "Google Drive Activity",
+   "slug": "GOOGLE_DRIVE_ACTIVITY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_drive_activity"
+  },
+  {
+   "name": "Google Keep",
+   "slug": "GOOGLEKEEP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/googlekeep"
+  },
+  {
+   "name": "Google Merchant Center",
+   "slug": "GOOGLE_MERCHANT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_merchant"
+  },
+  {
+   "name": "Google Site Verification",
+   "slug": "GOOGLE_SITE_VERIFICATION",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_site_verification"
+  },
+  {
+   "name": "Google Tag Manager",
+   "slug": "GOOGLE_TAG_MANAGER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/google_tag_manager"
+  },
+  {
+   "name": "Googlecontacts",
+   "slug": "GOOGLECONTACTS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/googlecontacts"
+  },
+  {
+   "name": "Googleforms",
+   "slug": "GOOGLEFORMS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/googleforms"
+  },
+  {
+   "name": "GoTo Training",
+   "slug": "GO_TO_TRAINING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/go_to_training"
+  },
+  {
+   "name": "Grafana Cloud MCP",
+   "slug": "GRAFANA_CLOUD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/grafana_cloud_mcp"
+  },
+  {
+   "name": "Granola MCP",
+   "slug": "GRANOLA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/granola_mcp"
+  },
+  {
+   "name": "Greptile MCP",
+   "slug": "GREPTILE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/greptile_mcp"
+  },
+  {
+   "name": "GrowthBook MCP",
+   "slug": "GROWTHBOOK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/growthbook_mcp"
+  },
+  {
+   "name": "GTmetrix MCP",
+   "slug": "GTMETRIX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/gtmetrix_mcp"
+  },
+  {
+   "name": "Gusto",
+   "slug": "GUSTO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/gusto"
+  },
+  {
+   "name": "HaloPSA",
+   "slug": "HALOPSA",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/halopsa"
+  },
+  {
+   "name": "Hashnode MCP",
+   "slug": "HASHNODE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/hashnode_mcp"
+  },
+  {
+   "name": "HelixDB MCP",
+   "slug": "HELIXDB_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/helixdb_mcp"
+  },
+  {
+   "name": "Help Scout",
+   "slug": "HELP_SCOUT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/help_scout"
+  },
+  {
+   "name": "Hex MCP",
+   "slug": "HEX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/hex_mcp"
+  },
+  {
+   "name": "Higgsfield MCP",
+   "slug": "HIGGSFIELD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/higgsfield_mcp"
+  },
+  {
+   "name": "HighLevel Agency",
+   "slug": "HIGHLEVEL_AGENCY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/highlevel_agency"
+  },
+  {
+   "name": "HighLevel Location",
+   "slug": "HIGHLEVEL_LOCATION",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/highlevel_location"
+  },
+  {
+   "name": "Hjarni MCP",
+   "slug": "HJARNI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/hjarni_mcp"
+  },
+  {
+   "name": "Honeycomb MCP",
+   "slug": "HONEYCOMB_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/honeycomb_mcp"
+  },
+  {
+   "name": "Hostinger MCP",
+   "slug": "HOSTINGER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/hostinger_mcp"
+  },
+  {
+   "name": "Hunter MCP",
+   "slug": "HUNTER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/hunter_mcp"
+  },
+  {
+   "name": "Hypotize MCP",
+   "slug": "HYPOTIZE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/hypotize_mcp"
+  },
+  {
+   "name": "Icons8 MCP",
+   "slug": "ICONS8_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/icons8_mcp"
+  },
+  {
+   "name": "Ideogram MCP",
+   "slug": "IDEOGRAM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ideogram_mcp"
+  },
+  {
+   "name": "Ignav Flights MCP",
+   "slug": "IGNAV_FLIGHTS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ignav_flights_mcp"
+  },
+  {
+   "name": "Imejis.io MCP",
+   "slug": "IMEJIS_IO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/imejis_io_mcp"
+  },
+  {
+   "name": "Imply Polaris",
+   "slug": "IMPLY_POLARIS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/imply_polaris"
+  },
+  {
+   "name": "Infisical",
+   "slug": "INFISICAL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/infisical"
+  },
+  {
+   "name": "Instatus MCP",
+   "slug": "INSTATUS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/instatus_mcp"
+  },
+  {
+   "name": "Ironclad",
+   "slug": "IRONCLAD",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ironclad"
+  },
+  {
+   "name": "Jam MCP",
+   "slug": "JAM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/jam_mcp"
+  },
+  {
+   "name": "Jentic MCP",
+   "slug": "JENTIC_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/jentic_mcp"
+  },
+  {
+   "name": "Jibble",
+   "slug": "JIBBLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/jibble"
+  },
+  {
+   "name": "Jira Service Management",
+   "slug": "JIRA_SERVICE_MANAGEMENT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/jira_service_management"
+  },
+  {
+   "name": "Jobber",
+   "slug": "JOBBER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/jobber"
+  },
+  {
+   "name": "Judge.me",
+   "slug": "JUDGE_ME",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/judge_me"
+  },
+  {
+   "name": "Kahoot MCP",
+   "slug": "KAHOOT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kahoot_mcp"
+  },
+  {
+   "name": "Kajabi",
+   "slug": "KAJABI",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kajabi"
+  },
+  {
+   "name": "Kapso MCP",
+   "slug": "KAPSO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kapso_mcp"
+  },
+  {
+   "name": "Kapwing MCP",
+   "slug": "KAPWING_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kapwing_mcp"
+  },
+  {
+   "name": "Keiki MCP",
+   "slug": "KEIKI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/keiki_mcp"
+  },
+  {
+   "name": "Kernel MCP",
+   "slug": "KERNEL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kernel_mcp"
+  },
+  {
+   "name": "Kick",
+   "slug": "KICK",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kick"
+  },
+  {
+   "name": "Kintone REST",
+   "slug": "KINTONE_REST",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kintone_rest"
+  },
+  {
+   "name": "Klaviyo",
+   "slug": "KLAVIYO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/klaviyo"
+  },
+  {
+   "name": "Klaviyo MCP",
+   "slug": "KLAVIYO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/klaviyo_mcp"
+  },
+  {
+   "name": "Kommo",
+   "slug": "KOMMO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kommo"
+  },
+  {
+   "name": "Kong Konnect MCP",
+   "slug": "KONGHQ_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/konghq_mcp"
+  },
+  {
+   "name": "Krea MCP",
+   "slug": "KREA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/krea_mcp"
+  },
+  {
+   "name": "Kroger",
+   "slug": "KROGER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kroger"
+  },
+  {
+   "name": "Kuliko AI MCP",
+   "slug": "KULIKO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/kuliko_mcp"
+  },
+  {
+   "name": "Lark",
+   "slug": "LARK",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lark"
+  },
+  {
+   "name": "LaunchDarkly",
+   "slug": "LAUNCH_DARKLY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/launch_darkly"
+  },
+  {
+   "name": "LaunchDarkly MCP",
+   "slug": "LAUNCH_DARKLY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/launch_darkly_mcp"
+  },
+  {
+   "name": "Lawmatics",
+   "slug": "LAWMATICS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lawmatics"
+  },
+  {
+   "name": "Legal Data Hunter MCP",
+   "slug": "LEGAL_DATA_HUNTER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/legal_data_hunter_mcp"
+  },
+  {
+   "name": "Lever",
+   "slug": "LEVER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lever"
+  },
+  {
+   "name": "Lightspeed Retail X-Series",
+   "slug": "LIGHTSPEED",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lightspeed"
+  },
+  {
+   "name": "LILT MCP",
+   "slug": "LILT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lilt_mcp"
+  },
+  {
+   "name": "Linear MCP",
+   "slug": "LINEAR_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/linear_mcp"
+  },
+  {
+   "name": "Linkedin Ads",
+   "slug": "LINKEDIN_ADS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/linkedin_ads"
+  },
+  {
+   "name": "Linkly MCP",
+   "slug": "LINKLY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/linkly_mcp"
+  },
+  {
+   "name": "Linode",
+   "slug": "LINODE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/linode"
+  },
+  {
+   "name": "LiveChat",
+   "slug": "LIVECHAT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/livechat"
+  },
+  {
+   "name": "Livestorm MCP",
+   "slug": "LIVESTORM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/livestorm_mcp"
+  },
+  {
+   "name": "LlamaIndex MCP",
+   "slug": "LLAMAINDEX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/llamaindex_mcp"
+  },
+  {
+   "name": "Lodgify",
+   "slug": "LODGIFY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lodgify"
+  },
+  {
+   "name": "Logfire MCP",
+   "slug": "LOGFIRE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/logfire_mcp"
+  },
+  {
+   "name": "Logo.dev MCP",
+   "slug": "LOGO_DEV_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/logo_dev_mcp"
+  },
+  {
+   "name": "LogRocket MCP",
+   "slug": "LOGROCKET_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/logrocket_mcp"
+  },
+  {
+   "name": "Longbridge MCP",
+   "slug": "LONGBRIDGE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/longbridge_mcp"
+  },
+  {
+   "name": "LottieFiles MCP",
+   "slug": "LOTTIEFILES_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lottiefiles_mcp"
+  },
+  {
+   "name": "Lucid MCP",
+   "slug": "LUCID_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lucid_mcp"
+  },
+  {
+   "name": "LunarCrush MCP",
+   "slug": "LUNARCRUSH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/lunarcrush_mcp"
+  },
+  {
+   "name": "Magic Patterns MCP",
+   "slug": "MAGIC_PATTERNS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/magic_patterns_mcp"
+  },
+  {
+   "name": "Mailercloud MCP",
+   "slug": "MAILERCLOUD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mailercloud_mcp"
+  },
+  {
+   "name": "MailUp",
+   "slug": "MAIL_UP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mail_up"
+  },
+  {
+   "name": "MarcoPolo MCP",
+   "slug": "MARCOPOLO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/marcopolo_mcp"
+  },
+  {
+   "name": "Marky MCP",
+   "slug": "MYMARKY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mymarky_mcp"
+  },
+  {
+   "name": "Matterport",
+   "slug": "MATTERPORT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/matterport"
+  },
+  {
+   "name": "MeisterTask",
+   "slug": "MEISTER_TASK",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/meister_task"
+  },
+  {
+   "name": "Mem0 MCP",
+   "slug": "MEM0_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mem0_mcp"
+  },
+  {
+   "name": "Memelord MCP",
+   "slug": "MEMELORD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/memelord_mcp"
+  },
+  {
+   "name": "Mercury MCP",
+   "slug": "MERCURY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mercury_mcp"
+  },
+  {
+   "name": "Metricool MCP",
+   "slug": "METRICOOL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/metricool_mcp"
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "slug": "MICROSOFT_COPILOT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_copilot"
+  },
+  {
+   "name": "Microsoft Advertising",
+   "slug": "MICROSOFT_ADVERTISING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_advertising"
+  },
+  {
+   "name": "Microsoft Defender",
+   "slug": "MICROSOFT_DEFENDER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_defender"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "slug": "MICROSOFT_ENTRA_ID",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_entra_id"
+  },
+  {
+   "name": "Microsoft Intune",
+   "slug": "MICROSOFT_INTUNE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_intune"
+  },
+  {
+   "name": "Microsoft Purview",
+   "slug": "MICROSOFT_PURVIEW",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_purview"
+  },
+  {
+   "name": "Microsoft Sentinel",
+   "slug": "MICROSOFT_SENTINEL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_sentinel"
+  },
+  {
+   "name": "Microsoft Viva Engage",
+   "slug": "MICROSOFT_VIVA_ENGAGE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/microsoft_viva_engage"
+  },
+  {
+   "name": "Midpage MCP",
+   "slug": "MIDPAGE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/midpage_mcp"
+  },
+  {
+   "name": "Mintlify MCP",
+   "slug": "MINTLIFY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mintlify_mcp"
+  },
+  {
+   "name": "Mixpanel MCP",
+   "slug": "MIXPANEL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mixpanel_mcp"
+  },
+  {
+   "name": "Mobbin MCP",
+   "slug": "MOBBIN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mobbin_mcp"
+  },
+  {
+   "name": "Mobile Text Alerts MCP",
+   "slug": "MOBILE_TEXT_ALERTS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mobile_text_alerts_mcp"
+  },
+  {
+   "name": "Modem MCP",
+   "slug": "MODEM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/modem_mcp"
+  },
+  {
+   "name": "Monday MCP",
+   "slug": "MONDAY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/monday_mcp"
+  },
+  {
+   "name": "Money Forward",
+   "slug": "MONEY_FORWARD",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/money_forward"
+  },
+  {
+   "name": "MongoDB",
+   "slug": "MONGODB",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mongodb"
+  },
+  {
+   "name": "MongoDB MCP",
+   "slug": "MONGODB_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mongodb_mcp"
+  },
+  {
+   "name": "Morgen MCP",
+   "slug": "MORGEN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/morgen_mcp"
+  },
+  {
+   "name": "MotherDuck MCP",
+   "slug": "MOTHERDUCK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/motherduck_mcp"
+  },
+  {
+   "name": "Motion by Mosaic MCP",
+   "slug": "MOSAIC_MOTION_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mosaic_motion_mcp"
+  },
+  {
+   "name": "Mux MCP",
+   "slug": "MUX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/mux_mcp"
+  },
+  {
+   "name": "Navan",
+   "slug": "NAVAN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/navan"
+  },
+  {
+   "name": "Needle MCP",
+   "slug": "NEEDLE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/needle_mcp"
+  },
+  {
+   "name": "Neo4J",
+   "slug": "NEO4J",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/neo4j"
+  },
+  {
+   "name": "Neon",
+   "slug": "NEON",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/neon"
+  },
+  {
+   "name": "Neon MCP",
+   "slug": "NEON_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/neon_mcp"
+  },
+  {
+   "name": "Netlify MCP",
+   "slug": "NETLIFY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/netlify_mcp"
+  },
+  {
+   "name": "Netsuite",
+   "slug": "NETSUITE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/netsuite"
+  },
+  {
+   "name": "NewsCatcher MCP",
+   "slug": "NEWSCATCHER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/newscatcher_mcp"
+  },
+  {
+   "name": "Nmbrs",
+   "slug": "NMBRS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/nmbrs"
+  },
+  {
+   "name": "NocoDB MCP",
+   "slug": "NOCODB_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/nocodb_mcp"
+  },
+  {
+   "name": "Notion MCP",
+   "slug": "NOTION_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/notion_mcp"
+  },
+  {
+   "name": "Notra MCP",
+   "slug": "USENOTRA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/usenotra_mcp"
+  },
+  {
+   "name": "Octagon MCP",
+   "slug": "OCTAGON_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/octagon_mcp"
+  },
+  {
+   "name": "Oh Dear MCP",
+   "slug": "OHDEAR_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ohdear_mcp"
+  },
+  {
+   "name": "Onepage MCP",
+   "slug": "ONEPAGE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/onepage_mcp"
+  },
+  {
+   "name": "ONLYOFFICE DocSpace MCP",
+   "slug": "ONLYOFFICE_DOCSPACE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/onlyoffice_docspace_mcp"
+  },
+  {
+   "name": "OpenAlex MCP",
+   "slug": "OPENALEX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/openalex_mcp"
+  },
+  {
+   "name": "Openlayer MCP",
+   "slug": "OPENLAYER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/openlayer_mcp"
+  },
+  {
+   "name": "OpenRouter MCP",
+   "slug": "OPENROUTER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/openrouter_mcp"
+  },
+  {
+   "name": "OpenSEO MCP",
+   "slug": "OPENSEO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/openseo_mcp"
+  },
+  {
+   "name": "OpenTable",
+   "slug": "OPEN_TABLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/open_table"
+  },
+  {
+   "name": "Opik MCP",
+   "slug": "OPIK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/opik_mcp"
+  },
+  {
+   "name": "Opper MCP",
+   "slug": "OPPER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/opper_mcp"
+  },
+  {
+   "name": "ORCID",
+   "slug": "ORCID",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/orcid"
+  },
+  {
+   "name": "OrgX MCP",
+   "slug": "ORGX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/orgx_mcp"
+  },
+  {
+   "name": "Orshot MCP",
+   "slug": "ORSHOT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/orshot_mcp"
+  },
+  {
+   "name": "Otter.ai MCP",
+   "slug": "OTTER_AI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/otter_ai_mcp"
+  },
+  {
+   "name": "Outbound MCP",
+   "slug": "OUTBOUND_DEV_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/outbound_dev_mcp"
+  },
+  {
+   "name": "Padlet MCP",
+   "slug": "PADLET_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/padlet_mcp"
+  },
+  {
+   "name": "PandaDoc MCP",
+   "slug": "PANDADOC_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/pandadoc_mcp"
+  },
+  {
+   "name": "Parallel Task MCP",
+   "slug": "PARALLEL_TASK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/parallel_task_mcp"
+  },
+  {
+   "name": "Park Graph MCP",
+   "slug": "PARK_GRAPH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/park_graph_mcp"
+  },
+  {
+   "name": "Parma",
+   "slug": "PARMA",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/parma"
+  },
+  {
+   "name": "Particl MCP",
+   "slug": "PARTICL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/particl_mcp"
+  },
+  {
+   "name": "Paypal",
+   "slug": "PAYPAL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/paypal"
+  },
+  {
+   "name": "PayPal Zettle",
+   "slug": "ZETTLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zettle"
+  },
+  {
+   "name": "Peec AI MCP",
+   "slug": "PEEC_AI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/peec_ai_mcp"
+  },
+  {
+   "name": "Perigon MCP",
+   "slug": "PERIGON_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/perigon_mcp"
+  },
+  {
+   "name": "Personio",
+   "slug": "PERSONIO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/personio"
+  },
+  {
+   "name": "Perspective AI MCP",
+   "slug": "GETPERSPECTIVE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/getperspective_mcp"
+  },
+  {
+   "name": "Photon MCP",
+   "slug": "PHOTON_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/photon_mcp"
+  },
+  {
+   "name": "Picsart MCP",
+   "slug": "PICSART_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/picsart_mcp"
+  },
+  {
+   "name": "Pinata MCP",
+   "slug": "PINATA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/pinata_mcp"
+  },
+  {
+   "name": "Pinecone",
+   "slug": "PINECONE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/pinecone"
+  },
+  {
+   "name": "PingOne",
+   "slug": "PINGONE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/pingone"
+  },
+  {
+   "name": "Pipedrive",
+   "slug": "PIPEDRIVE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/pipedrive"
+  },
+  {
+   "name": "Pixelbin MCP",
+   "slug": "PIXELBIN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/pixelbin_mcp"
+  },
+  {
+   "name": "Plaid MCP",
+   "slug": "PLAID_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/plaid_mcp"
+  },
+  {
+   "name": "Plain MCP",
+   "slug": "PLAIN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/plain_mcp"
+  },
+  {
+   "name": "PlanetScale",
+   "slug": "PLANETSCALE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/planetscale"
+  },
+  {
+   "name": "Podio",
+   "slug": "PODIO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/podio"
+  },
+  {
+   "name": "Polar",
+   "slug": "POLAR",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/polar"
+  },
+  {
+   "name": "Portant MCP",
+   "slug": "PORTANT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/portant_mcp"
+  },
+  {
+   "name": "Porter MCP",
+   "slug": "PORTER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/porter_mcp"
+  },
+  {
+   "name": "PostHog MCP",
+   "slug": "POSTHOG_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/posthog_mcp"
+  },
+  {
+   "name": "Postman MCP",
+   "slug": "POSTMAN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/postman_mcp"
+  },
+  {
+   "name": "PredictLeads MCP",
+   "slug": "PREDICTLEADS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/predictleads_mcp"
+  },
+  {
+   "name": "Printful",
+   "slug": "PRINTFUL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/printful"
+  },
+  {
+   "name": "Process Street MCP",
+   "slug": "PROCESS_STREET_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/process_street_mcp"
+  },
+  {
+   "name": "Procore Company Admin",
+   "slug": "PROCORE_COMPANY_ADMIN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_company_admin"
+  },
+  {
+   "name": "Procore Core",
+   "slug": "PROCORE_CORE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_core"
+  },
+  {
+   "name": "Procore Field Operations",
+   "slug": "PROCORE_FIELD_OPERATIONS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_field_operations"
+  },
+  {
+   "name": "Procore Financials",
+   "slug": "PROCORE_FINANCIALS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_financials"
+  },
+  {
+   "name": "Procore Preconstruction",
+   "slug": "PROCORE_PRECONSTRUCTION",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_preconstruction"
+  },
+  {
+   "name": "Procore Project Documents",
+   "slug": "PROCORE_PROJECT_DOCUMENTS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_project_documents"
+  },
+  {
+   "name": "Procore Quality & Safety",
+   "slug": "PROCORE_QUALITY_SAFETY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_quality_safety"
+  },
+  {
+   "name": "Procore Resource Management",
+   "slug": "PROCORE_RESOURCE_MANAGEMENT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/procore_resource_management"
+  },
+  {
+   "name": "Product Hunt",
+   "slug": "PRODUCT_HUNT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/product_hunt"
+  },
+  {
+   "name": "Product Hunt MCP",
+   "slug": "PRODUCT_HUNT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/product_hunt_mcp"
+  },
+  {
+   "name": "Productboard MCP",
+   "slug": "PRODUCTBOARD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/productboard_mcp"
+  },
+  {
+   "name": "ProductNow MCP",
+   "slug": "PRODUCTNOW_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/productnow_mcp"
+  },
+  {
+   "name": "Pylon MCP",
+   "slug": "PYLON_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/pylon_mcp"
+  },
+  {
+   "name": "QuickNode MCP",
+   "slug": "QUICKNODE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/quicknode_mcp"
+  },
+  {
+   "name": "Quire",
+   "slug": "QUIRE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/quire"
+  },
+  {
+   "name": "Quire MCP",
+   "slug": "QUIRE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/quire_mcp"
+  },
+  {
+   "name": "Quo MCP",
+   "slug": "QUO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/quo_mcp"
+  },
+  {
+   "name": "Railway",
+   "slug": "RAILWAY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/railway"
+  },
+  {
+   "name": "Railway MCP",
+   "slug": "RAILWAY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/railway_mcp"
+  },
+  {
+   "name": "Ramp",
+   "slug": "RAMP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ramp"
+  },
+  {
+   "name": "Ramp MCP",
+   "slug": "RAMP_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ramp_mcp"
+  },
+  {
+   "name": "Razorpay",
+   "slug": "RAZORPAY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/razorpay"
+  },
+  {
+   "name": "RD Station Marketing",
+   "slug": "RD_STATION_MARKETING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/rd_station_marketing"
+  },
+  {
+   "name": "Read AI MCP",
+   "slug": "READ_AI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/read_ai_mcp"
+  },
+  {
+   "name": "Rebrandly",
+   "slug": "REBRANDLY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/rebrandly"
+  },
+  {
+   "name": "Recraft MCP",
+   "slug": "RECRAFT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/recraft_mcp"
+  },
+  {
+   "name": "Recruitee",
+   "slug": "RECRUITEE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/recruitee"
+  },
+  {
+   "name": "Reloadly",
+   "slug": "RELOADLY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/reloadly"
+  },
+  {
+   "name": "Resend MCP",
+   "slug": "RESEND_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/resend_mcp"
+  },
+  {
+   "name": "Rillet",
+   "slug": "RILLET",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/rillet"
+  },
+  {
+   "name": "Roblox",
+   "slug": "ROBLOX",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/roblox"
+  },
+  {
+   "name": "Roboflow MCP",
+   "slug": "ROBOFLOW_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/roboflow_mcp"
+  },
+  {
+   "name": "Rootly MCP",
+   "slug": "ROOTLY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/rootly_mcp"
+  },
+  {
+   "name": "Sage Intacct",
+   "slug": "SAGE_INTACCT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sage_intacct"
+  },
+  {
+   "name": "Salesforce Data 360",
+   "slug": "SALESFORCE_DATA_360",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/salesforce_data_360"
+  },
+  {
+   "name": "Salesforce Service Cloud",
+   "slug": "SALESFORCE_SERVICE_CLOUD",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/salesforce_service_cloud"
+  },
+  {
+   "name": "Sanity MCP",
+   "slug": "SANITY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sanity_mcp"
+  },
+  {
+   "name": "SavvyCal",
+   "slug": "SAVVYCAL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/savvycal"
+  },
+  {
+   "name": "Scheduleonce",
+   "slug": "SCHEDULEONCE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/scheduleonce"
+  },
+  {
+   "name": "Schedulin MCP",
+   "slug": "SCHEDULIN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/schedulin_mcp"
+  },
+  {
+   "name": "Scorecard MCP",
+   "slug": "SCORECARD_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/scorecard_mcp"
+  },
+  {
+   "name": "Search Atlas MCP",
+   "slug": "SEARCHATLAS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/searchatlas_mcp"
+  },
+  {
+   "name": "Search1API MCP",
+   "slug": "SEARCH1API_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/search1api_mcp"
+  },
+  {
+   "name": "SearchAPI MCP",
+   "slug": "SEARCHAPI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/searchapi_mcp"
+  },
+  {
+   "name": "Sellfy MCP",
+   "slug": "SELLFY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sellfy_mcp"
+  },
+  {
+   "name": "Semrush MCP",
+   "slug": "SEMRUSH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/semrush_mcp"
+  },
+  {
+   "name": "Sendloop",
+   "slug": "SENDLOOP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sendloop"
+  },
+  {
+   "name": "SendPulse",
+   "slug": "SEND_PULSE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/send_pulse"
+  },
+  {
+   "name": "Sentry MCP",
+   "slug": "SENTRY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sentry_mcp"
+  },
+  {
+   "name": "Serpstat MCP",
+   "slug": "SERPSTAT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/serpstat_mcp"
+  },
+  {
+   "name": "ServiceM8 MCP",
+   "slug": "SERVICEM8_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/servicem8_mcp"
+  },
+  {
+   "name": "ServiceNow",
+   "slug": "SERVICENOW",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/servicenow"
+  },
+  {
+   "name": "ServiceTitan",
+   "slug": "SERVICETITAN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/servicetitan"
+  },
+  {
+   "name": "SharePoint Graph",
+   "slug": "SHAREPOINT_GRAPH",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sharepoint_graph"
+  },
+  {
+   "name": "Shipeasy MCP",
+   "slug": "SHIPEASY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/shipeasy_mcp"
+  },
+  {
+   "name": "Shopify",
+   "slug": "SHOPIFY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/shopify"
+  },
+  {
+   "name": "Shotlane MCP",
+   "slug": "SHOTLANE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/shotlane_mcp"
+  },
+  {
+   "name": "Sideshow MCP",
+   "slug": "SIDESHOW_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sideshow_mcp"
+  },
+  {
+   "name": "Signeasy",
+   "slug": "SIGNEASY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/signeasy"
+  },
+  {
+   "name": "SignNow",
+   "slug": "SIGN_NOW",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sign_now"
+  },
+  {
+   "name": "SignWith MCP",
+   "slug": "SIGNWITH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/signwith_mcp"
+  },
+  {
+   "name": "SimpleLocalize MCP",
+   "slug": "SIMPLELOCALIZE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/simplelocalize_mcp"
+  },
+  {
+   "name": "Simplescraper MCP",
+   "slug": "SIMPLESCRAPER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/simplescraper_mcp"
+  },
+  {
+   "name": "SingularityApp MCP",
+   "slug": "SINGULARITYAPP_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/singularityapp_mcp"
+  },
+  {
+   "name": "Site24x7",
+   "slug": "SITE24X7",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/site24x7"
+  },
+  {
+   "name": "Slite MCP",
+   "slug": "SLITE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/slite_mcp"
+  },
+  {
+   "name": "Smartsheet",
+   "slug": "SMARTSHEET",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/smartsheet"
+  },
+  {
+   "name": "Smokeball",
+   "slug": "SMOKEBALL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/smokeball"
+  },
+  {
+   "name": "Snapchat",
+   "slug": "SNAPCHAT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/snapchat"
+  },
+  {
+   "name": "SnapRender MCP",
+   "slug": "SNAPRENDER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/snaprender_mcp"
+  },
+  {
+   "name": "Snitcher MCP",
+   "slug": "SNITCHER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/snitcher_mcp"
+  },
+  {
+   "name": "Snowflake",
+   "slug": "SNOWFLAKE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/snowflake"
+  },
+  {
+   "name": "Snyk",
+   "slug": "SNYK",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/snyk"
+  },
+  {
+   "name": "Sophos Central",
+   "slug": "SOPHOS_CENTRAL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sophos_central"
+  },
+  {
+   "name": "SoundCloud",
+   "slug": "SOUNDCLOUD",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/soundcloud"
+  },
+  {
+   "name": "Spider MCP",
+   "slug": "SPIDER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/spider_mcp"
+  },
+  {
+   "name": "Splice MCP",
+   "slug": "SPLICE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/splice_mcp"
+  },
+  {
+   "name": "Spotify",
+   "slug": "SPOTIFY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/spotify"
+  },
+  {
+   "name": "Spreaker",
+   "slug": "SPREAKER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/spreaker"
+  },
+  {
+   "name": "Sprout Social",
+   "slug": "SPROUT_SOCIAL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/sprout_social"
+  },
+  {
+   "name": "Squarespace",
+   "slug": "SQUARESPACE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/squarespace"
+  },
+  {
+   "name": "Starcovery MCP",
+   "slug": "STARCOVERY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/starcovery_mcp"
+  },
+  {
+   "name": "Statsig MCP",
+   "slug": "STATSIG_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/statsig_mcp"
+  },
+  {
+   "name": "Storyblok",
+   "slug": "STORYBLOK",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/storyblok"
+  },
+  {
+   "name": "Stripe MCP",
+   "slug": "STRIPE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/stripe_mcp"
+  },
+  {
+   "name": "Stytch MCP",
+   "slug": "STYTCH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/stytch_mcp"
+  },
+  {
+   "name": "Suno MCP",
+   "slug": "SUNO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/suno_mcp"
+  },
+  {
+   "name": "Supabase MCP",
+   "slug": "SUPABASE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/supabase_mcp"
+  },
+  {
+   "name": "Supabase Read MCP",
+   "slug": "SUPABASE_READ_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/supabase_read_mcp"
+  },
+  {
+   "name": "Supadata MCP",
+   "slug": "SUPADATA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/supadata_mcp"
+  },
+  {
+   "name": "Superhuman Docs MCP",
+   "slug": "SUPERHUMAN_DOCS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/superhuman_docs_mcp"
+  },
+  {
+   "name": "SurveyMonkey",
+   "slug": "SURVEY_MONKEY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/survey_monkey"
+  },
+  {
+   "name": "Survicate MCP",
+   "slug": "SURVICATE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/survicate_mcp"
+  },
+  {
+   "name": "Synthesize Bio MCP",
+   "slug": "SYNTHESIZE_BIO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/synthesize_bio_mcp"
+  },
+  {
+   "name": "Tally",
+   "slug": "TALLY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/tally"
+  },
+  {
+   "name": "Tally MCP",
+   "slug": "TALLY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/tally_mcp"
+  },
+  {
+   "name": "Tavily MCP",
+   "slug": "TAVILY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/tavily_mcp"
+  },
+  {
+   "name": "Teamleader Focus",
+   "slug": "TEAMLEADER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/teamleader"
+  },
+  {
+   "name": "Templated MCP",
+   "slug": "TEMPLATED_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/templated_mcp"
+  },
+  {
+   "name": "TheirStack MCP",
+   "slug": "THEIRSTACK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/theirstack_mcp"
+  },
+  {
+   "name": "ThoughtSpot Spotter MCP",
+   "slug": "THOUGHTSPOT_SPOTTER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/thoughtspot_spotter_mcp"
+  },
+  {
+   "name": "Threads",
+   "slug": "THREADS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/threads"
+  },
+  {
+   "name": "ThunderPhone MCP",
+   "slug": "THUNDERPHONE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/thunderphone_mcp"
+  },
+  {
+   "name": "Ticket Tailor MCP",
+   "slug": "TICKET_TAILOR_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ticket_tailor_mcp"
+  },
+  {
+   "name": "Ticketdesk AI MCP",
+   "slug": "TICKETDESK_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/ticketdesk_mcp"
+  },
+  {
+   "name": "TIDAL",
+   "slug": "TIDAL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/tidal"
+  },
+  {
+   "name": "Tiktok",
+   "slug": "TIKTOK",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/tiktok"
+  },
+  {
+   "name": "TinyFish MCP",
+   "slug": "TINYFISH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/tinyfish_mcp"
+  },
+  {
+   "name": "Tipalti",
+   "slug": "TIPALTI",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/tipalti"
+  },
+  {
+   "name": "Todoist MCP",
+   "slug": "TODOIST_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/todoist_mcp"
+  },
+  {
+   "name": "Toneden",
+   "slug": "TONEDEN",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/toneden"
+  },
+  {
+   "name": "Transifex MCP",
+   "slug": "TRANSIFEX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/transifex_mcp"
+  },
+  {
+   "name": "Trello MCP",
+   "slug": "TRELLO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/trello_mcp"
+  },
+  {
+   "name": "Trellus MCP",
+   "slug": "TRELLUS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/trellus_mcp"
+  },
+  {
+   "name": "TrueList MCP",
+   "slug": "TRUELIST_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/truelist_mcp"
+  },
+  {
+   "name": "TruthScan MCP",
+   "slug": "TRUTHSCAN_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/truthscan_mcp"
+  },
+  {
+   "name": "Twelve Data MCP",
+   "slug": "TWELVE_DATA_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/twelve_data_mcp"
+  },
+  {
+   "name": "Twilio",
+   "slug": "TWILIO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/twilio"
+  },
+  {
+   "name": "Twitter",
+   "slug": "TWITTER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/twitter"
+  },
+  {
+   "name": "Typeform MCP",
+   "slug": "TYPEFORM_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/typeform_mcp"
+  },
+  {
+   "name": "Typefully MCP",
+   "slug": "TYPEFULLY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/typefully_mcp"
+  },
+  {
+   "name": "Uku MCP",
+   "slug": "UKU_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/uku_mcp"
+  },
+  {
+   "name": "Unbounce MCP",
+   "slug": "UNBOUNCE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/unbounce_mcp"
+  },
+  {
+   "name": "Universe",
+   "slug": "UNIVERSE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/universe"
+  },
+  {
+   "name": "Unkey MCP",
+   "slug": "UNKEY_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/unkey_mcp"
+  },
+  {
+   "name": "Unsplash",
+   "slug": "UNSPLASH",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/unsplash"
+  },
+  {
+   "name": "Unstoppable Domains MCP",
+   "slug": "UNSTOPPABLEDOMAINS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/unstoppabledomains_mcp"
+  },
+  {
+   "name": "Upstash MCP",
+   "slug": "UPSTASH_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/upstash_mcp"
+  },
+  {
+   "name": "UserJot MCP",
+   "slug": "USERJOT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/userjot_mcp"
+  },
+  {
+   "name": "Vantage MCP",
+   "slug": "VANTAGE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vantage_mcp"
+  },
+  {
+   "name": "Vapi MCP",
+   "slug": "VAPI_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vapi_mcp"
+  },
+  {
+   "name": "VEED MCP",
+   "slug": "VEED_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/veed_mcp"
+  },
+  {
+   "name": "Vercel",
+   "slug": "VERCEL",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vercel"
+  },
+  {
+   "name": "Vercel MCP",
+   "slug": "VERCEL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vercel_mcp"
+  },
+  {
+   "name": "Vibe",
+   "slug": "VIBE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vibe"
+  },
+  {
+   "name": "Vibe Prospecting MCP",
+   "slug": "VIBE_PROSPECTING_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vibe_prospecting_mcp"
+  },
+  {
+   "name": "VideoDB MCP",
+   "slug": "VIDEODB_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/videodb_mcp"
+  },
+  {
+   "name": "vidIQ MCP",
+   "slug": "VIDIQ_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vidiq_mcp"
+  },
+  {
+   "name": "ViewMax MCP",
+   "slug": "VIEWMAX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/viewmax_mcp"
+  },
+  {
+   "name": "Vimeo",
+   "slug": "VIMEO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/vimeo"
+  },
+  {
+   "name": "VirusTotal MCP",
+   "slug": "VIRUSTOTAL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/virustotal_mcp"
+  },
+  {
+   "name": "Webflow",
+   "slug": "WEBFLOW",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/webflow"
+  },
+  {
+   "name": "Webflow MCP",
+   "slug": "WEBFLOW_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/webflow_mcp"
+  },
+  {
+   "name": "Webshare MCP",
+   "slug": "WEBSHARE_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/webshare_mcp"
+  },
+  {
+   "name": "Whimsical MCP",
+   "slug": "WHIMSICAL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/whimsical_mcp"
+  },
+  {
+   "name": "Whop",
+   "slug": "WHOP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/whop"
+  },
+  {
+   "name": "WildApricot",
+   "slug": "WILD_APRICOT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/wild_apricot"
+  },
+  {
+   "name": "Wispr Flow MCP",
+   "slug": "WISPR_FLOW_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/wispr_flow_mcp"
+  },
+  {
+   "name": "Wix",
+   "slug": "WIX",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/wix"
+  },
+  {
+   "name": "Wix MCP",
+   "slug": "WIX_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/wix_mcp"
+  },
+  {
+   "name": "Wonder MCP",
+   "slug": "WONDER_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/wonder_mcp"
+  },
+  {
+   "name": "Wonderchat MCP",
+   "slug": "WONDERCHAT_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/wonderchat_mcp"
+  },
+  {
+   "name": "WoopSocial MCP",
+   "slug": "WOOPSOCIAL_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/woopsocial_mcp"
+  },
+  {
+   "name": "WordPress.com",
+   "slug": "WORDPRESS_COM",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/wordpress_com"
+  },
+  {
+   "name": "Workable",
+   "slug": "WORKABLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/workable"
+  },
+  {
+   "name": "Workday",
+   "slug": "WORKDAY",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/workday"
+  },
+  {
+   "name": "Workday Adaptive Planning",
+   "slug": "WORKDAY_ADAPTIVE_PLANNING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/workday_adaptive_planning"
+  },
+  {
+   "name": "WorkOS MCP",
+   "slug": "WORKOS_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/workos_mcp"
+  },
+  {
+   "name": "X MCP",
+   "slug": "X_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/x_mcp"
+  },
+  {
+   "name": "Xero",
+   "slug": "XERO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/xero"
+  },
+  {
+   "name": "Zelt",
+   "slug": "ZELT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zelt"
+  },
+  {
+   "name": "Zernio MCP",
+   "slug": "ZERNIO_MCP",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zernio_mcp"
+  },
+  {
+   "name": "Zoho Analytics",
+   "slug": "ZOHO_ANALYTICS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_analytics"
+  },
+  {
+   "name": "Zoho Billing",
+   "slug": "ZOHO_BILLING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_billing"
+  },
+  {
+   "name": "Zoho Bookings",
+   "slug": "ZOHO_BOOKINGS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_bookings"
+  },
+  {
+   "name": "Zoho BugTracker",
+   "slug": "ZOHO_BUGTRACKER",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_bugtracker"
+  },
+  {
+   "name": "Zoho Calendar",
+   "slug": "ZOHO_CALENDAR",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_calendar"
+  },
+  {
+   "name": "Zoho Campaigns",
+   "slug": "ZOHO_CAMPAIGNS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_campaigns"
+  },
+  {
+   "name": "Zoho Cliq",
+   "slug": "ZOHO_CLIQ",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_cliq"
+  },
+  {
+   "name": "Zoho Creator",
+   "slug": "ZOHO_CREATOR",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_creator"
+  },
+  {
+   "name": "Zoho Expense",
+   "slug": "ZOHO_EXPENSE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_expense"
+  },
+  {
+   "name": "Zoho Forms",
+   "slug": "ZOHO_FORMS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_forms"
+  },
+  {
+   "name": "Zoho FSM",
+   "slug": "ZOHO_FSM",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_fsm"
+  },
+  {
+   "name": "Zoho Meeting",
+   "slug": "ZOHO_MEETING",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_meeting"
+  },
+  {
+   "name": "Zoho People",
+   "slug": "ZOHO_PEOPLE",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_people"
+  },
+  {
+   "name": "Zoho Projects",
+   "slug": "ZOHO_PROJECTS",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_projects"
+  },
+  {
+   "name": "Zoho Recruit",
+   "slug": "ZOHO_RECRUIT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_recruit"
+  },
+  {
+   "name": "Zoho SalesIQ",
+   "slug": "ZOHO_SALESIQ",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_salesiq"
+  },
+  {
+   "name": "Zoho Sheet",
+   "slug": "ZOHO_SHEET",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoho_sheet"
+  },
+  {
+   "name": "Zoom Team Chat",
+   "slug": "ZOOM_CHAT",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoom_chat"
+  },
+  {
+   "name": "Zoominfo",
+   "slug": "ZOOMINFO",
+   "managedOAuth": false,
+   "docs": "https://docs.composio.dev/toolkits/zoominfo"
+  }
+ ]
+}

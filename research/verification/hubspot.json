@@ -1,0 +1,83 @@
+{
+  "checkedAt": "2026-12-05",
+  "checker": "claude-opus-5-5 (verifier subagent)",
+  "results": [
+    {
+      "id": "c21",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/manage-apps-in-hubspot",
+      "found": "Manage-apps page: marketplace OAuth apps install in up to 25 accounts \"(not including developer test accounts)\" before listing, unlimited after. The changelog (new-marketplace-distribution-app-install-limits) ties the cap to apps \"created or migrated to version 2025.2\", enforced September 22, 2025. It names only 2025.2; 'or later' is inferred from the current docs, which state the 25 cap without a version qualifier.",
+      "fix": ""
+    },
+    {
+      "id": "c22",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/manage-apps-in-hubspot",
+      "found": "Manage-apps page: private OAuth apps install in \"up to 10 allowlisted accounts (not including developer test accounts)\". Static token apps install in 1 standard account plus up to 10 developer test accounts. The 100-for-Solution-Partners figure appears only in the changelog (new-marketplace-distribution-app-install-limits), not on the docs page.",
+      "fix": ""
+    },
+    {
+      "id": "c28",
+      "verdict": "partly",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/marketplace-restrictions",
+      "found": "Restrictions page (MCP & AI connectors): when an AI interprets natural language and picks CRM actions, the app must enforce user-level permissions. \"Standard OAuth tokens are not sufficient for this purpose.\" Build requirement: the MCP auth app, or \"the project-based MCP app\" if also using isUserLevel: true. The listing-requirements page separately says AI connectors need user-level access or HubSpot's MCP Server.",
+      "fix": "Say 'built either as an MCP auth app or as a project-based MCP app with isUserLevel: true'. The page says project-based MCP app, not any project-based app."
+    },
+    {
+      "id": "c30",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/user-level-apps",
+      "found": "Page says to use the latest CLI, 8.15.0, with platformVersion 2026.09 in hsproject.json, and isUserLevel: true in app-hsmeta.json config. Account-level apps \"cannot currently be migrated to user-level access\". The feature table marks app cards, serverless functions, webhooks, custom workflow actions and agent tools as not supported (also app events, app objects, CMS, SCIM). Only a listed subset of REST APIs is supported.",
+      "fix": ""
+    },
+    {
+      "id": "c25",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/app-marketplace-listing-requirements",
+      "found": "The page says the app \"must use OAuth as its sole authorization method\". It needs at least three active, unique installs: unaffiliated production accounts with successful activity in the past 30 days. The app \"must use all of the scopes that it requests\"; conditionally required or optional scopes are allowed for scopes that apply only to some users.",
+      "fix": ""
+    },
+    {
+      "id": "c29",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/list-apps/listing-your-app/marketplace-restrictions",
+      "found": "Ineligible integration architectures (three): credential and token brokering (primary commercial offering is storing, managing or distributing end-user OAuth tokens or API credentials for third-party developers), developer-only infrastructure, and white-label integration infrastructure.",
+      "fix": ""
+    },
+    {
+      "id": "c1",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/changelog/legacy-public-app-creation-sunset",
+      "found": "Changelog (April 23, 2026): legacy public app creation disabled May 26, 2026 for accounts created on or after that date, and June 23, 2026 for existing accounts. \"New public app development should use the Projects-based app platform.\"",
+      "fix": ""
+    },
+    {
+      "id": "c2",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/overview",
+      "found": "Overview lists v2025.2, v2026.03 and v2026.09 as created and deployed via the HubSpot CLI. It says \"New legacy apps cannot be created\" (existing legacy private and public apps remain supported).",
+      "fix": ""
+    },
+    {
+      "id": "c19",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/blog/oauth-token-management-hubspot-integrations",
+      "found": "HubSpot developer blog (Jan 13, 2026): \"Refresh tokens don't expire (for now)!\" They stay valid unless the user uninstalls or you revoke them. The refresh response can include \"potentially a new refresh token - always use the latest one.\" The reference docs (manage-oauth-tokens, oauth-v3 guide) only call it a \"long-term\" credential and give no lifetime, so docs do not settle it.",
+      "fix": "Keep HubSpot's '(for now)' hedge and note the source is a blog post, not reference docs; reference docs state no refresh-token lifetime."
+    },
+    {
+      "id": "c38",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/api-reference/legacy/authentication/oauth-tokens/create-oauth-token",
+      "found": "Token endpoint spec lists code_verifier as a string field with no description and never mentions PKCE. The OAuth quickstart guide, the manage-oauth-tokens reference and the oauth-v3 guide do not mention PKCE, code_challenge or code_verifier; the v3 guide only says it leverages OAuth 2.1.",
+      "fix": ""
+    },
+    {
+      "id": "c44",
+      "verdict": "supported",
+      "checkedUrl": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/create-an-app",
+      "found": "Neither the create-an-app page (CLI steps: install, hs project create, upload, install in test account, hs project dev) nor the getting-started quickstart states any time estimate. The 1-3 h and 8-30 h figures are the guide's own inference and cannot be checked against a source.",
+      "fix": ""
+    }
+  ]
+}
