@@ -66,7 +66,7 @@ export default function GeneratePanel({ query, mode, recorded }: { query: string
               value={draftKey}
               onChange={(e) => setDraftKey(e.target.value)}
               placeholder="sk-ant-…"
-              className="w-full bg-transparent font-mono text-sm outline-none placeholder:text-[var(--muted)]"
+              className="w-full bg-transparent font-mono text-base outline-none placeholder:text-[var(--muted)] sm:text-sm"
             />
           </label>
           <button type="submit" disabled={!valid} className="btn-grad inline-flex h-14 items-center justify-center gap-2 rounded-full px-6 font-bold">

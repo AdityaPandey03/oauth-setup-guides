@@ -31,7 +31,7 @@ export default function Directory({ rows, source, fetchedAt }: { rows: Row[]; so
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={`Search ${rows.length} toolkits`}
-            className="w-full bg-transparent text-sm outline-none placeholder:text-[var(--muted)]"
+            className="w-full bg-transparent text-base outline-none placeholder:text-[var(--muted)] sm:text-sm"
           />
         </label>
         <div className="flex gap-1 rounded-2xl bg-[var(--chip)] p-1 text-sm" role="group" aria-label="Filter by who provides the OAuth app">

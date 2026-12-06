@@ -152,7 +152,8 @@ function StepCard({ s, n, claims }: { s: Step; n: number; claims: Map<string, Cl
       <span className="btn-grad absolute left-0 top-3 inline-flex h-10 w-10 items-center justify-center rounded-2xl text-sm font-extrabold">{n}</span>
       <div className="glass sheen rounded-3xl p-5">
         <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
-          <h4 className="min-w-0 flex-1 font-bold leading-snug">{s.title}</h4>
+          {/* min width keeps the title readable on phones: the badges wrap below it instead of squeezing it. */}
+          <h4 className="min-w-[60%] flex-1 font-bold leading-snug">{s.title}</h4>
           <div className="flex flex-wrap gap-1.5">
             {s.owner && <OwnerBadge owner={s.owner} />}
             {s.activeTime && (
@@ -490,8 +491,9 @@ export default function GuideView({ guide, draft = false }: { guide: Partial<Gui
           )}
           {arr(guide.scopes).length > 0 && (
             <div className="glass sheen mt-4 overflow-x-auto rounded-[28px]">
-              <table className="w-full text-left text-sm">
-                <thead className="text-[11px] uppercase tracking-wider text-[var(--muted)]">
+              {/* Phones: each row stacks as a card. Wider: a normal table that wraps at word boundaries. */}
+              <table className="w-full text-left text-sm max-sm:block sm:[overflow-wrap:break-word]">
+                <thead className="text-[11px] uppercase tracking-wider text-[var(--muted)] max-sm:hidden">
                   <tr>
                     <th className="px-5 py-3.5 font-bold">Scope</th>
                     <th className="px-5 py-3.5 font-bold">Tier</th>
@@ -499,19 +501,19 @@ export default function GuideView({ guide, draft = false }: { guide: Partial<Gui
                     <th className="px-5 py-3.5 font-bold">Note</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[var(--line)]">
+                <tbody className="divide-y divide-[var(--line)] max-sm:block">
                   {arr(guide.scopes).map((s, i) => (
-                    <tr key={i} className="align-top">
-                      <td className="break-all px-5 py-3 font-mono text-[12.5px]">{s.scope}</td>
-                      <td className="px-5 py-3">{s.tier}</td>
-                      <td className="px-5 py-3">
+                    <tr key={i} className="align-top max-sm:flex max-sm:flex-wrap max-sm:items-center max-sm:gap-2 max-sm:px-4 max-sm:py-4">
+                      <td className="break-all px-5 py-3 font-mono text-[12.5px] max-sm:basis-full max-sm:p-0">{s.scope}</td>
+                      <td className="px-5 py-3 max-sm:p-0 max-sm:text-xs max-sm:font-semibold">{s.tier}</td>
+                      <td className="px-5 py-3 max-sm:p-0">
                         {s.needsReview ? (
                           <Pill cls="bg-rose-500/12 text-rose-700 ring-rose-500/25 dark:text-rose-300">Yes</Pill>
                         ) : (
                           <Pill cls="bg-emerald-500/12 text-emerald-700 ring-emerald-500/25 dark:text-emerald-300">No</Pill>
                         )}
                       </td>
-                      <td className="px-5 py-3 text-[var(--muted-strong)]">{s.note}</td>
+                      <td className="px-5 py-3 text-[var(--muted-strong)] max-sm:basis-full max-sm:p-0">{s.note}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -553,8 +555,9 @@ export default function GuideView({ guide, draft = false }: { guide: Partial<Gui
             .join(" · ")}
         >
           <div className="glass sheen overflow-x-auto rounded-[28px]">
-            <table className="w-full text-left text-sm">
-              <thead className="text-[11px] uppercase tracking-wider text-[var(--muted)]">
+            {/* Phones: each claim stacks as a card. Wider: a normal table that wraps at word boundaries. */}
+            <table className="w-full text-left text-sm max-sm:block sm:[overflow-wrap:break-word]">
+              <thead className="text-[11px] uppercase tracking-wider text-[var(--muted)] max-sm:hidden">
                 <tr>
                   <th className="w-14 px-5 py-3.5 font-bold">#</th>
                   <th className="px-5 py-3.5 font-bold">Claim</th>
@@ -562,22 +565,26 @@ export default function GuideView({ guide, draft = false }: { guide: Partial<Gui
                   <th className="px-5 py-3.5 font-bold">Sources</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[var(--line)]">
+              <tbody className="divide-y divide-[var(--line)] max-sm:block">
                 {arr(guide.claims).map((cl) => {
                   const e = EVIDENCE[cl.status] ?? EVIDENCE.uncertain;
                   return (
-                    <tr key={cl.id} id={`claim-${cl.id}`} className="scroll-mt-40 align-top transition target:bg-[var(--chip)]">
-                      <td className="px-5 py-3 font-mono text-xs text-[var(--muted)]">{cl.id}</td>
-                      <td className="px-5 py-3 leading-relaxed">
+                    <tr
+                      key={cl.id}
+                      id={`claim-${cl.id}`}
+                      className="scroll-mt-40 align-top transition target:bg-[var(--chip)] max-sm:flex max-sm:flex-wrap max-sm:items-center max-sm:gap-x-2 max-sm:gap-y-2 max-sm:px-4 max-sm:py-4"
+                    >
+                      <td className="px-5 py-3 font-mono text-xs text-[var(--muted)] max-sm:order-1 max-sm:p-0">{cl.id}</td>
+                      <td className="px-5 py-3 leading-relaxed max-sm:order-3 max-sm:basis-full max-sm:p-0">
                         {cl.text}
                         {cl.note && <p className="mt-1 text-xs text-[var(--muted)]">{cl.note}</p>}
                       </td>
-                      <td className="px-5 py-3">
+                      <td className="px-5 py-3 max-sm:order-2 max-sm:p-0">
                         <Pill cls={e.cls} title={e.help}>
                           {e.label}
                         </Pill>
                       </td>
-                      <td className="min-w-52 px-5 py-3">
+                      <td className="px-5 py-3 max-sm:order-4 max-sm:basis-full max-sm:p-0 sm:min-w-52">
                         {arr(cl.sourceIds).map((sid) => {
                           const s = sources.get(sid);
                           return s ? <SourceLink key={sid} s={s} /> : null;

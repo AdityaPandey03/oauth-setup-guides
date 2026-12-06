@@ -121,9 +121,10 @@ export default function RunView({
         </div>
       )}
 
-      <div className={`grid gap-6 ${guide ? "" : "lg:grid-cols-[20rem_1fr]"}`}>
+      {/* minmax(0,…) columns: long one-line log entries truncate instead of widening the page on phones. */}
+      <div className={`grid grid-cols-[minmax(0,1fr)] gap-6 ${guide ? "" : "lg:grid-cols-[20rem_minmax(0,1fr)]"}`}>
         {!guide && (
-          <aside className="glass sheen scroll-quiet h-fit rounded-[28px] p-4 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto">
+          <aside className="glass sheen scroll-quiet h-fit min-w-0 rounded-[28px] p-4 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto">
             <h2 className="mb-3 flex items-center gap-2 px-1 text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">
               <Radio className="h-3.5 w-3.5 text-[var(--accent)]" /> Agent activity
             </h2>

@@ -55,7 +55,7 @@ export default function GenerateForm({ libraryIndex }: { libraryIndex: { slug: s
             maxLength={120}
             autoComplete="off"
             placeholder="e.g. Calendly or pipedrive.com"
-            className="w-full bg-transparent text-[15px] text-[var(--fg)] outline-none placeholder:text-[var(--muted)]"
+            className="w-full bg-transparent text-base text-[var(--fg)] outline-none sm:text-[15px] placeholder:text-[var(--muted)]"
           />
         </div>
         <button type="submit" className="btn-grad flex h-12 shrink-0 items-center gap-2 rounded-full px-4 font-semibold sm:h-14 sm:px-6">
